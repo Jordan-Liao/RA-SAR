@@ -1,0 +1,2690 @@
+[
+  {
+    "phase1_index": 68,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Buick_Excelle_GT/X_HH_30_330_743586.tif",
+    "label_id": 0,
+    "acq": "sandstone|X|30|330",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 69,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Buick_Excelle_GT/X_HV_30_330_546637.tif",
+    "label_id": 0,
+    "acq": "sandstone|X|30|330",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 70,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Buick_Excelle_GT/X_VH_30_330_736617.tif",
+    "label_id": 0,
+    "acq": "sandstone|X|30|330",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 71,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Buick_Excelle_GT/X_VV_30_330_621288.tif",
+    "label_id": 0,
+    "acq": "sandstone|X|30|330",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 100,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Buick_GL8/KU_HH_15_150_94531.tif",
+    "label_id": 1,
+    "acq": "sandstone|KU|15|150",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 101,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Buick_GL8/KU_HV_15_150_425006.tif",
+    "label_id": 1,
+    "acq": "sandstone|KU|15|150",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 102,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Buick_GL8/KU_VH_15_150_249031.tif",
+    "label_id": 1,
+    "acq": "sandstone|KU|15|150",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 103,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Buick_GL8/KU_VV_15_150_31562.tif",
+    "label_id": 1,
+    "acq": "sandstone|KU|15|150",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 176,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Buick_GL8/X_HH_45_240_838298.tif",
+    "label_id": 1,
+    "acq": "sandstone|X|45|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 177,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Buick_GL8/X_HV_45_240_646637.tif",
+    "label_id": 1,
+    "acq": "sandstone|X|45|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 178,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Buick_GL8/X_VH_45_240_840084.tif",
+    "label_id": 1,
+    "acq": "sandstone|X|45|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 179,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Buick_GL8/X_VV_45_240_836274.tif",
+    "label_id": 1,
+    "acq": "sandstone|X|45|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 216,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/CNHTC_HOWO/KU_HH_45_30_108592.tif",
+    "label_id": 2,
+    "acq": "sandstone|KU|45|30",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 217,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/CNHTC_HOWO/KU_HV_45_30_584980.tif",
+    "label_id": 2,
+    "acq": "sandstone|KU|45|30",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 218,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/CNHTC_HOWO/KU_VH_45_30_923233.tif",
+    "label_id": 2,
+    "acq": "sandstone|KU|45|30",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 219,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/CNHTC_HOWO/KU_VV_45_30_288319.tif",
+    "label_id": 2,
+    "acq": "sandstone|KU|45|30",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 256,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/CNHTC_HOWO/X_HH_30_240_772777.tif",
+    "label_id": 2,
+    "acq": "sandstone|X|30|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 257,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/CNHTC_HOWO/X_HV_30_240_828485.tif",
+    "label_id": 2,
+    "acq": "sandstone|X|30|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 258,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/CNHTC_HOWO/X_VH_30_240_383476.tif",
+    "label_id": 2,
+    "acq": "sandstone|X|30|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 259,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/CNHTC_HOWO/X_VV_30_240_782309.tif",
+    "label_id": 2,
+    "acq": "sandstone|X|30|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 296,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/KU_HH_15_300_232614.tif",
+    "label_id": 3,
+    "acq": "bare_soil|KU|15|300",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 297,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/KU_HV_15_300_110487.tif",
+    "label_id": 3,
+    "acq": "bare_soil|KU|15|300",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 298,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/KU_VH_15_300_445893.tif",
+    "label_id": 3,
+    "acq": "bare_soil|KU|15|300",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 299,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/KU_VV_15_300_151615.tif",
+    "label_id": 3,
+    "acq": "bare_soil|KU|15|300",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 312,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/KU_HH_45_30_239459.tif",
+    "label_id": 3,
+    "acq": "bare_soil|KU|45|30",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 313,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/KU_HV_45_30_267015.tif",
+    "label_id": 3,
+    "acq": "bare_soil|KU|45|30",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 314,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/KU_VH_45_30_890378.tif",
+    "label_id": 3,
+    "acq": "bare_soil|KU|45|30",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 315,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/KU_VV_45_30_215728.tif",
+    "label_id": 3,
+    "acq": "bare_soil|KU|45|30",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 360,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/X_HH_45_90_1847.tif",
+    "label_id": 3,
+    "acq": "bare_soil|X|45|90",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 361,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/X_HV_45_90_560618.tif",
+    "label_id": 3,
+    "acq": "bare_soil|X|45|90",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 362,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/X_VH_45_90_335.tif",
+    "label_id": 3,
+    "acq": "bare_soil|X|45|90",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 363,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/X_VV_45_90_830971.tif",
+    "label_id": 3,
+    "acq": "bare_soil|X|45|90",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 364,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/X_HH_45_270_594591.tif",
+    "label_id": 3,
+    "acq": "bare_soil|X|45|270",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 365,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/X_HV_45_270_152359.tif",
+    "label_id": 3,
+    "acq": "bare_soil|X|45|270",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 366,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/X_VH_45_270_197367.tif",
+    "label_id": 3,
+    "acq": "bare_soil|X|45|270",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 367,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/X_VV_45_270_31481.tif",
+    "label_id": 3,
+    "acq": "bare_soil|X|45|270",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 372,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/X_HH_60_150_73151.tif",
+    "label_id": 3,
+    "acq": "bare_soil|X|60|150",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 373,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/X_HV_60_150_875482.tif",
+    "label_id": 3,
+    "acq": "bare_soil|X|60|150",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 374,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/X_VH_60_150_431781.tif",
+    "label_id": 3,
+    "acq": "bare_soil|X|60|150",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 375,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_CS75_Plus/X_VV_60_150_600800.tif",
+    "label_id": 3,
+    "acq": "bare_soil|X|60|150",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 516,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_Starlight_4500/KU_HH_60_15_245731.tif",
+    "label_id": 4,
+    "acq": "sandstone|KU|60|15",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 517,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_Starlight_4500/KU_HV_60_15_565029.tif",
+    "label_id": 4,
+    "acq": "sandstone|KU|60|15",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 518,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_Starlight_4500/KU_VH_60_15_763086.tif",
+    "label_id": 4,
+    "acq": "sandstone|KU|60|15",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 519,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chang'an_Starlight_4500/KU_VV_60_15_109722.tif",
+    "label_id": 4,
+    "acq": "sandstone|KU|60|15",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 632,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Changfeng_Cheetah_CFA6473C/X_HH_15_180_123773.tif",
+    "label_id": 5,
+    "acq": "sandstone|X|15|180",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 633,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Changfeng_Cheetah_CFA6473C/X_HV_15_180_289146.tif",
+    "label_id": 5,
+    "acq": "sandstone|X|15|180",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 634,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Changfeng_Cheetah_CFA6473C/X_VH_15_180_642731.tif",
+    "label_id": 5,
+    "acq": "sandstone|X|15|180",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 635,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Changfeng_Cheetah_CFA6473C/X_VV_15_180_878703.tif",
+    "label_id": 5,
+    "acq": "sandstone|X|15|180",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 752,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Changlin_8228-5/X_HH_45_240_65407.tif",
+    "label_id": 6,
+    "acq": "sandstone|X|45|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 753,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Changlin_8228-5/X_HV_45_240_765579.tif",
+    "label_id": 6,
+    "acq": "sandstone|X|45|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 754,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Changlin_8228-5/X_VH_45_240_35150.tif",
+    "label_id": 6,
+    "acq": "sandstone|X|45|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 755,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Changlin_8228-5/X_VV_45_240_965948.tif",
+    "label_id": 6,
+    "acq": "sandstone|X|45|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 784,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_Arrizo 5/KU_HH_30_180_963458.tif",
+    "label_id": 7,
+    "acq": "sandstone|KU|30|180",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 785,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_Arrizo 5/KU_HV_30_180_151694.tif",
+    "label_id": 7,
+    "acq": "sandstone|KU|30|180",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 786,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_Arrizo 5/KU_VH_30_180_808103.tif",
+    "label_id": 7,
+    "acq": "sandstone|KU|30|180",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 787,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_Arrizo 5/KU_VV_30_180_389451.tif",
+    "label_id": 7,
+    "acq": "sandstone|KU|30|180",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 860,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_Arrizo 5/X_HH_60_285_950592.tif",
+    "label_id": 7,
+    "acq": "sandstone|X|60|285",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 861,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_Arrizo 5/X_HV_60_285_734105.tif",
+    "label_id": 7,
+    "acq": "sandstone|X|60|285",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 862,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_Arrizo 5/X_VH_60_285_129372.tif",
+    "label_id": 7,
+    "acq": "sandstone|X|60|285",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 863,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_Arrizo 5/X_VV_60_285_686582.tif",
+    "label_id": 7,
+    "acq": "sandstone|X|60|285",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 912,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_qq3/X_HH_15_30_749645.tif",
+    "label_id": 8,
+    "acq": "sandstone|X|15|30",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 913,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_qq3/X_HV_15_30_387428.tif",
+    "label_id": 8,
+    "acq": "sandstone|X|15|30",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 914,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_qq3/X_VH_15_30_784719.tif",
+    "label_id": 8,
+    "acq": "sandstone|X|15|30",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 915,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_qq3/X_VV_15_30_798156.tif",
+    "label_id": 8,
+    "acq": "sandstone|X|15|30",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 916,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_qq3/X_HH_15_90_328625.tif",
+    "label_id": 8,
+    "acq": "sandstone|X|15|90",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 917,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_qq3/X_HV_15_90_503496.tif",
+    "label_id": 8,
+    "acq": "sandstone|X|15|90",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 918,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_qq3/X_VH_15_90_349093.tif",
+    "label_id": 8,
+    "acq": "sandstone|X|15|90",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 919,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chery_qq3/X_VV_15_90_560059.tif",
+    "label_id": 8,
+    "acq": "sandstone|X|15|90",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 972,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chevrolet_Blazer_1998/KU_HH_30_0_298488.tif",
+    "label_id": 9,
+    "acq": "sandstone|KU|30|0",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 973,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chevrolet_Blazer_1998/KU_HV_30_0_163561.tif",
+    "label_id": 9,
+    "acq": "sandstone|KU|30|0",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 974,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chevrolet_Blazer_1998/KU_VH_30_0_154951.tif",
+    "label_id": 9,
+    "acq": "sandstone|KU|30|0",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 975,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chevrolet_Blazer_1998/KU_VV_30_0_356844.tif",
+    "label_id": 9,
+    "acq": "sandstone|KU|30|0",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1020,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chevrolet_Blazer_1998/X_HH_30_90_67383.tif",
+    "label_id": 9,
+    "acq": "sandstone|X|30|90",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1021,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chevrolet_Blazer_1998/X_HV_30_90_430447.tif",
+    "label_id": 9,
+    "acq": "sandstone|X|30|90",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1022,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chevrolet_Blazer_1998/X_VH_30_90_908533.tif",
+    "label_id": 9,
+    "acq": "sandstone|X|30|90",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1023,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Chevrolet_Blazer_1998/X_VV_30_90_17886.tif",
+    "label_id": 9,
+    "acq": "sandstone|X|30|90",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1096,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Duolika/KU_HH_60_105_453287.tif",
+    "label_id": 10,
+    "acq": "sandstone|KU|60|105",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1097,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Duolika/KU_HV_60_105_840024.tif",
+    "label_id": 10,
+    "acq": "sandstone|KU|60|105",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1098,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Duolika/KU_VH_60_105_549863.tif",
+    "label_id": 10,
+    "acq": "sandstone|KU|60|105",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1099,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Duolika/KU_VV_60_105_795283.tif",
+    "label_id": 10,
+    "acq": "sandstone|KU|60|105",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1120,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Duolika/X_HH_30_240_611530.tif",
+    "label_id": 10,
+    "acq": "sandstone|X|30|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1121,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Duolika/X_HV_30_240_842574.tif",
+    "label_id": 10,
+    "acq": "sandstone|X|30|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1122,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Duolika/X_VH_30_240_643609.tif",
+    "label_id": 10,
+    "acq": "sandstone|X|30|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1123,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Duolika/X_VV_30_240_530233.tif",
+    "label_id": 10,
+    "acq": "sandstone|X|30|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1152,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/KU_HH_15_120_834698.tif",
+    "label_id": 11,
+    "acq": "bare_soil|KU|15|120",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1153,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/KU_HV_15_120_364260.tif",
+    "label_id": 11,
+    "acq": "bare_soil|KU|15|120",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1154,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/KU_VH_15_120_956184.tif",
+    "label_id": 11,
+    "acq": "bare_soil|KU|15|120",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1155,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/KU_VV_15_120_318552.tif",
+    "label_id": 11,
+    "acq": "bare_soil|KU|15|120",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1164,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/KU_HH_30_30_953737.tif",
+    "label_id": 11,
+    "acq": "bare_soil|KU|30|30",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1165,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/KU_HV_30_30_202949.tif",
+    "label_id": 11,
+    "acq": "bare_soil|KU|30|30",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1166,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/KU_VH_30_30_282393.tif",
+    "label_id": 11,
+    "acq": "bare_soil|KU|30|30",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1167,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/KU_VV_30_30_700101.tif",
+    "label_id": 11,
+    "acq": "bare_soil|KU|30|30",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1192,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/KU_HH_60_240_374442.tif",
+    "label_id": 11,
+    "acq": "bare_soil|KU|60|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1193,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/KU_HV_60_240_786623.tif",
+    "label_id": 11,
+    "acq": "bare_soil|KU|60|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1194,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/KU_VH_60_240_472904.tif",
+    "label_id": 11,
+    "acq": "bare_soil|KU|60|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1195,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/KU_VV_60_240_693819.tif",
+    "label_id": 11,
+    "acq": "bare_soil|KU|60|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1228,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/X_HH_45_270_522943.tif",
+    "label_id": 11,
+    "acq": "bare_soil|X|45|270",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1229,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/X_HV_45_270_372762.tif",
+    "label_id": 11,
+    "acq": "bare_soil|X|45|270",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1230,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/X_VH_45_270_91181.tif",
+    "label_id": 11,
+    "acq": "bare_soil|X|45|270",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1231,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_EQ6608LTV/X_VV_45_270_401469.tif",
+    "label_id": 11,
+    "acq": "bare_soil|X|45|270",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1348,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/KU_HH_15_270_729787.tif",
+    "label_id": 12,
+    "acq": "bare_soil|KU|15|270",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1349,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/KU_HV_15_270_988765.tif",
+    "label_id": 12,
+    "acq": "bare_soil|KU|15|270",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1350,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/KU_VH_15_270_926105.tif",
+    "label_id": 12,
+    "acq": "bare_soil|KU|15|270",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1351,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/KU_VV_15_270_206446.tif",
+    "label_id": 12,
+    "acq": "bare_soil|KU|15|270",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1388,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/KU_HH_60_300_950284.tif",
+    "label_id": 12,
+    "acq": "bare_soil|KU|60|300",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1389,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/KU_HV_60_300_10396.tif",
+    "label_id": 12,
+    "acq": "bare_soil|KU|60|300",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1390,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/KU_VH_60_300_120517.tif",
+    "label_id": 12,
+    "acq": "bare_soil|KU|60|300",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1391,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/KU_VV_60_300_79028.tif",
+    "label_id": 12,
+    "acq": "bare_soil|KU|60|300",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1392,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/X_HH_15_30_194059.tif",
+    "label_id": 12,
+    "acq": "bare_soil|X|15|30",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1393,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/X_HV_15_30_985068.tif",
+    "label_id": 12,
+    "acq": "bare_soil|X|15|30",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1394,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/X_VH_15_30_792384.tif",
+    "label_id": 12,
+    "acq": "bare_soil|X|15|30",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1395,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/X_VV_15_30_536486.tif",
+    "label_id": 12,
+    "acq": "bare_soil|X|15|30",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1532,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/X_HH_60_285_686685.tif",
+    "label_id": 12,
+    "acq": "sandstone|X|60|285",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1533,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/X_HV_60_285_719665.tif",
+    "label_id": 12,
+    "acq": "sandstone|X|60|285",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1534,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/X_VH_60_285_36346.tif",
+    "label_id": 12,
+    "acq": "sandstone|X|60|285",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1535,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Forthing_Lingzhi/X_VV_60_285_22222.tif",
+    "label_id": 12,
+    "acq": "sandstone|X|60|285",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1540,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Tianjin_DFH2200B/KU_HH_15_150_823792.tif",
+    "label_id": 13,
+    "acq": "sandstone|KU|15|150",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1541,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Tianjin_DFH2200B/KU_HV_15_150_899900.tif",
+    "label_id": 13,
+    "acq": "sandstone|KU|15|150",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1542,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Tianjin_DFH2200B/KU_VH_15_150_994144.tif",
+    "label_id": 13,
+    "acq": "sandstone|KU|15|150",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1543,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Tianjin_DFH2200B/KU_VV_15_150_713023.tif",
+    "label_id": 13,
+    "acq": "sandstone|KU|15|150",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1624,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Tianjin_DFH2200B/X_HH_60_195_411434.tif",
+    "label_id": 13,
+    "acq": "sandstone|X|60|195",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1625,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Tianjin_DFH2200B/X_HV_60_195_927582.tif",
+    "label_id": 13,
+    "acq": "sandstone|X|60|195",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1626,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Tianjin_DFH2200B/X_VH_60_195_398106.tif",
+    "label_id": 13,
+    "acq": "sandstone|X|60|195",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1627,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Tianjin_DFH2200B/X_VV_60_195_189990.tif",
+    "label_id": 13,
+    "acq": "sandstone|X|60|195",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1648,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Tianjin_KR230/KU_HH_30_180_271090.tif",
+    "label_id": 14,
+    "acq": "sandstone|KU|30|180",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1649,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Tianjin_KR230/KU_HV_30_180_22906.tif",
+    "label_id": 14,
+    "acq": "sandstone|KU|30|180",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1650,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Tianjin_KR230/KU_VH_30_180_396945.tif",
+    "label_id": 14,
+    "acq": "sandstone|KU|30|180",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1651,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Dongfeng_Tianjin_KR230/KU_VV_30_180_472715.tif",
+    "label_id": 14,
+    "acq": "sandstone|KU|30|180",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1812,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/FAW_J6P/X_HH_60_45_404193.tif",
+    "label_id": 15,
+    "acq": "sandstone|X|60|45",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1813,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/FAW_J6P/X_HV_60_45_627434.tif",
+    "label_id": 15,
+    "acq": "sandstone|X|60|45",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1814,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/FAW_J6P/X_VH_60_45_509603.tif",
+    "label_id": 15,
+    "acq": "sandstone|X|60|45",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1815,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/FAW_J6P/X_VV_60_45_700653.tif",
+    "label_id": 15,
+    "acq": "sandstone|X|60|45",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1876,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/FAW_Jiabao_T51/X_HH_15_90_546762.tif",
+    "label_id": 16,
+    "acq": "sandstone|X|15|90",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1877,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/FAW_Jiabao_T51/X_HV_15_90_49683.tif",
+    "label_id": 16,
+    "acq": "sandstone|X|15|90",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1878,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/FAW_Jiabao_T51/X_VH_15_90_26417.tif",
+    "label_id": 16,
+    "acq": "sandstone|X|15|90",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1879,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/FAW_Jiabao_T51/X_VV_15_90_304176.tif",
+    "label_id": 16,
+    "acq": "sandstone|X|15|90",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1884,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/FAW_Jiabao_T51/X_HH_30_90_739253.tif",
+    "label_id": 16,
+    "acq": "sandstone|X|30|90",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1885,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/FAW_Jiabao_T51/X_HV_30_90_830712.tif",
+    "label_id": 16,
+    "acq": "sandstone|X|30|90",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1886,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/FAW_Jiabao_T51/X_VH_30_90_930782.tif",
+    "label_id": 16,
+    "acq": "sandstone|X|30|90",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1887,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/FAW_Jiabao_T51/X_VV_30_90_285493.tif",
+    "label_id": 16,
+    "acq": "sandstone|X|30|90",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 1944,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Foton_BJ1045V9JB5-54/KU_HH_45_30_502617.tif",
+    "label_id": 17,
+    "acq": "sandstone|KU|45|30",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 1945,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Foton_BJ1045V9JB5-54/KU_HV_45_30_649144.tif",
+    "label_id": 17,
+    "acq": "sandstone|KU|45|30",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 1946,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Foton_BJ1045V9JB5-54/KU_VH_45_30_673377.tif",
+    "label_id": 17,
+    "acq": "sandstone|KU|45|30",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 1947,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Foton_BJ1045V9JB5-54/KU_VV_45_30_700401.tif",
+    "label_id": 17,
+    "acq": "sandstone|KU|45|30",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2044,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/KU_HH_45_150_368234.tif",
+    "label_id": 18,
+    "acq": "bare_soil|KU|45|150",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2045,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/KU_HV_45_150_983835.tif",
+    "label_id": 18,
+    "acq": "bare_soil|KU|45|150",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2046,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/KU_VH_45_150_34510.tif",
+    "label_id": 18,
+    "acq": "bare_soil|KU|45|150",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2047,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/KU_VV_45_150_130805.tif",
+    "label_id": 18,
+    "acq": "bare_soil|KU|45|150",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2048,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/KU_HH_45_300_183211.tif",
+    "label_id": 18,
+    "acq": "bare_soil|KU|45|300",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2049,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/KU_HV_45_300_312367.tif",
+    "label_id": 18,
+    "acq": "bare_soil|KU|45|300",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2050,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/KU_VH_45_300_253171.tif",
+    "label_id": 18,
+    "acq": "bare_soil|KU|45|300",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2051,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/KU_VV_45_300_963077.tif",
+    "label_id": 18,
+    "acq": "bare_soil|KU|45|300",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2072,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/X_HH_15_300_427517.tif",
+    "label_id": 18,
+    "acq": "bare_soil|X|15|300",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2073,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/X_HV_15_300_935486.tif",
+    "label_id": 18,
+    "acq": "bare_soil|X|15|300",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2074,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/X_VH_15_300_391409.tif",
+    "label_id": 18,
+    "acq": "bare_soil|X|15|300",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2075,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/X_VV_15_300_558532.tif",
+    "label_id": 18,
+    "acq": "bare_soil|X|15|300",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2104,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/X_HH_60_210_281002.tif",
+    "label_id": 18,
+    "acq": "bare_soil|X|60|210",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2105,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/X_HV_60_210_883806.tif",
+    "label_id": 18,
+    "acq": "bare_soil|X|60|210",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2106,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/X_VH_60_210_826608.tif",
+    "label_id": 18,
+    "acq": "bare_soil|X|60|210",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2107,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/X_VV_60_210_480682.tif",
+    "label_id": 18,
+    "acq": "bare_soil|X|60|210",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2200,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/X_HH_60_195_575252.tif",
+    "label_id": 18,
+    "acq": "sandstone|X|60|195",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2201,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/X_HV_60_195_936878.tif",
+    "label_id": 18,
+    "acq": "sandstone|X|60|195",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2202,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/X_VH_60_195_503439.tif",
+    "label_id": 18,
+    "acq": "sandstone|X|60|195",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2203,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_Voleex_C50/X_VV_60_195_295620.tif",
+    "label_id": 18,
+    "acq": "sandstone|X|60|195",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2216,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/KU_HH_15_300_449722.tif",
+    "label_id": 19,
+    "acq": "bare_soil|KU|15|300",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2217,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/KU_HV_15_300_284293.tif",
+    "label_id": 19,
+    "acq": "bare_soil|KU|15|300",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2218,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/KU_VH_15_300_920013.tif",
+    "label_id": 19,
+    "acq": "bare_soil|KU|15|300",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2219,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/KU_VV_15_300_148000.tif",
+    "label_id": 19,
+    "acq": "bare_soil|KU|15|300",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2220,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/KU_HH_30_30_619029.tif",
+    "label_id": 19,
+    "acq": "bare_soil|KU|30|30",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2221,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/KU_HV_30_30_762583.tif",
+    "label_id": 19,
+    "acq": "bare_soil|KU|30|30",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2222,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/KU_VH_30_30_445615.tif",
+    "label_id": 19,
+    "acq": "bare_soil|KU|30|30",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2223,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/KU_VV_30_30_796769.tif",
+    "label_id": 19,
+    "acq": "bare_soil|KU|30|30",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2244,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/KU_HH_60_120_306075.tif",
+    "label_id": 19,
+    "acq": "bare_soil|KU|60|120",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2245,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/KU_HV_60_120_477819.tif",
+    "label_id": 19,
+    "acq": "bare_soil|KU|60|120",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2246,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/KU_VH_60_120_555055.tif",
+    "label_id": 19,
+    "acq": "bare_soil|KU|60|120",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2247,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/KU_VV_60_120_991275.tif",
+    "label_id": 19,
+    "acq": "bare_soil|KU|60|120",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2272,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/X_HH_30_270_490800.tif",
+    "label_id": 19,
+    "acq": "bare_soil|X|30|270",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2273,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/X_HV_30_270_83459.tif",
+    "label_id": 19,
+    "acq": "bare_soil|X|30|270",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2274,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/X_VH_30_270_50631.tif",
+    "label_id": 19,
+    "acq": "bare_soil|X|30|270",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2275,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/X_VV_30_270_818578.tif",
+    "label_id": 19,
+    "acq": "bare_soil|X|30|270",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2300,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/X_HH_60_240_43530.tif",
+    "label_id": 19,
+    "acq": "bare_soil|X|60|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2301,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/X_HV_60_240_656215.tif",
+    "label_id": 19,
+    "acq": "bare_soil|X|60|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2302,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/X_VH_60_240_663420.tif",
+    "label_id": 19,
+    "acq": "bare_soil|X|60|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2303,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Great_Wall_poer/X_VV_60_240_602286.tif",
+    "label_id": 19,
+    "acq": "bare_soil|X|60|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2416,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/KU_HH_30_150_630072.tif",
+    "label_id": 20,
+    "acq": "bare_soil|KU|30|150",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2417,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/KU_HV_30_150_843058.tif",
+    "label_id": 20,
+    "acq": "bare_soil|KU|30|150",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2418,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/KU_VH_30_150_285300.tif",
+    "label_id": 20,
+    "acq": "bare_soil|KU|30|150",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2419,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/KU_VV_30_150_255768.tif",
+    "label_id": 20,
+    "acq": "bare_soil|KU|30|150",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2444,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/KU_HH_60_300_655048.tif",
+    "label_id": 20,
+    "acq": "bare_soil|KU|60|300",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2445,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/KU_HV_60_300_4743.tif",
+    "label_id": 20,
+    "acq": "bare_soil|KU|60|300",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2446,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/KU_VH_60_300_93563.tif",
+    "label_id": 20,
+    "acq": "bare_soil|KU|60|300",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2447,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/KU_VV_60_300_521789.tif",
+    "label_id": 20,
+    "acq": "bare_soil|KU|60|300",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2460,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/X_HH_30_240_841677.tif",
+    "label_id": 20,
+    "acq": "bare_soil|X|30|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2461,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/X_HV_30_240_739616.tif",
+    "label_id": 20,
+    "acq": "bare_soil|X|30|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2462,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/X_VH_30_240_647379.tif",
+    "label_id": 20,
+    "acq": "bare_soil|X|30|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2463,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/X_VV_30_240_404707.tif",
+    "label_id": 20,
+    "acq": "bare_soil|X|30|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2468,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/X_HH_30_330_517148.tif",
+    "label_id": 20,
+    "acq": "bare_soil|X|30|330",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2469,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/X_HV_30_330_597516.tif",
+    "label_id": 20,
+    "acq": "bare_soil|X|30|330",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2470,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/X_VH_30_330_285309.tif",
+    "label_id": 20,
+    "acq": "bare_soil|X|30|330",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2471,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hawtai_EV160B/X_VV_30_330_152387.tif",
+    "label_id": 20,
+    "acq": "bare_soil|X|30|330",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2604,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hongqi_CA7180A3E/KU_HH_30_0_907557.tif",
+    "label_id": 21,
+    "acq": "sandstone|KU|30|0",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2605,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hongqi_CA7180A3E/KU_HV_30_0_38562.tif",
+    "label_id": 21,
+    "acq": "sandstone|KU|30|0",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2606,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hongqi_CA7180A3E/KU_VH_30_0_494266.tif",
+    "label_id": 21,
+    "acq": "sandstone|KU|30|0",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2607,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hongqi_CA7180A3E/KU_VV_30_0_63073.tif",
+    "label_id": 21,
+    "acq": "sandstone|KU|30|0",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2624,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hongqi_CA7180A3E/KU_HH_45_210_197523.tif",
+    "label_id": 21,
+    "acq": "sandstone|KU|45|210",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2625,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hongqi_CA7180A3E/KU_HV_45_210_179446.tif",
+    "label_id": 21,
+    "acq": "sandstone|KU|45|210",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2626,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hongqi_CA7180A3E/KU_VH_45_210_896144.tif",
+    "label_id": 21,
+    "acq": "sandstone|KU|45|210",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2627,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hongqi_CA7180A3E/KU_VV_45_210_21835.tif",
+    "label_id": 21,
+    "acq": "sandstone|KU|45|210",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2764,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hongqi_h5/X_HH_45_150_931583.tif",
+    "label_id": 22,
+    "acq": "sandstone|X|45|150",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2765,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hongqi_h5/X_HV_45_150_92414.tif",
+    "label_id": 22,
+    "acq": "sandstone|X|45|150",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2766,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hongqi_h5/X_VH_45_150_591532.tif",
+    "label_id": 22,
+    "acq": "sandstone|X|45|150",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2767,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hongqi_h5/X_VV_45_150_394514.tif",
+    "label_id": 22,
+    "acq": "sandstone|X|45|150",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2792,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Huanghai_N1/KU_HH_15_270_580690.tif",
+    "label_id": 23,
+    "acq": "sandstone|KU|15|270",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2793,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Huanghai_N1/KU_HV_15_270_640174.tif",
+    "label_id": 23,
+    "acq": "sandstone|KU|15|270",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2794,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Huanghai_N1/KU_VH_15_270_768263.tif",
+    "label_id": 23,
+    "acq": "sandstone|KU|15|270",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2795,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Huanghai_N1/KU_VV_15_270_164866.tif",
+    "label_id": 23,
+    "acq": "sandstone|KU|15|270",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2840,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Huanghai_N1/X_HH_15_180_856191.tif",
+    "label_id": 23,
+    "acq": "sandstone|X|15|180",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2841,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Huanghai_N1/X_HV_15_180_740640.tif",
+    "label_id": 23,
+    "acq": "sandstone|X|15|180",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2842,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Huanghai_N1/X_VH_15_180_886594.tif",
+    "label_id": 23,
+    "acq": "sandstone|X|15|180",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2843,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Huanghai_N1/X_VV_15_180_409801.tif",
+    "label_id": 23,
+    "acq": "sandstone|X|15|180",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2880,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hyundai_HLF25_II/KU_HH_15_60_130142.tif",
+    "label_id": 24,
+    "acq": "sandstone|KU|15|60",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2881,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hyundai_HLF25_II/KU_HV_15_60_42347.tif",
+    "label_id": 24,
+    "acq": "sandstone|KU|15|60",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2882,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hyundai_HLF25_II/KU_VH_15_60_226883.tif",
+    "label_id": 24,
+    "acq": "sandstone|KU|15|60",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2883,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Hyundai_HLF25_II/KU_VV_15_60_842154.tif",
+    "label_id": 24,
+    "acq": "sandstone|KU|15|60",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 2996,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/KU_HH_30_210_128378.tif",
+    "label_id": 25,
+    "acq": "bare_soil|KU|30|210",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 2997,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/KU_HV_30_210_905468.tif",
+    "label_id": 25,
+    "acq": "bare_soil|KU|30|210",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 2998,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/KU_VH_30_210_708432.tif",
+    "label_id": 25,
+    "acq": "bare_soil|KU|30|210",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 2999,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/KU_VV_30_210_465506.tif",
+    "label_id": 25,
+    "acq": "bare_soil|KU|30|210",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3024,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/X_HH_15_30_871550.tif",
+    "label_id": 25,
+    "acq": "bare_soil|X|15|30",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3025,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/X_HV_15_30_217663.tif",
+    "label_id": 25,
+    "acq": "bare_soil|X|15|30",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3026,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/X_VH_15_30_55003.tif",
+    "label_id": 25,
+    "acq": "bare_soil|X|15|30",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3027,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/X_VV_15_30_150239.tif",
+    "label_id": 25,
+    "acq": "bare_soil|X|15|30",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3044,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/X_HH_30_330_717235.tif",
+    "label_id": 25,
+    "acq": "bare_soil|X|30|330",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3045,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/X_HV_30_330_164407.tif",
+    "label_id": 25,
+    "acq": "bare_soil|X|30|330",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3046,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/X_VH_30_330_786425.tif",
+    "label_id": 25,
+    "acq": "bare_soil|X|30|330",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3047,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/X_VV_30_330_38802.tif",
+    "label_id": 25,
+    "acq": "bare_soil|X|30|330",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3056,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/X_HH_45_300_568538.tif",
+    "label_id": 25,
+    "acq": "bare_soil|X|45|300",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3057,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/X_HV_45_300_834082.tif",
+    "label_id": 25,
+    "acq": "bare_soil|X|45|300",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3058,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/X_VH_45_300_302536.tif",
+    "label_id": 25,
+    "acq": "bare_soil|X|45|300",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3059,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JAC_Junling/X_VV_45_300_430953.tif",
+    "label_id": 25,
+    "acq": "bare_soil|X|45|300",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3172,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/KU_HH_15_270_208509.tif",
+    "label_id": 26,
+    "acq": "bare_soil|KU|15|270",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3173,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/KU_HV_15_270_275889.tif",
+    "label_id": 26,
+    "acq": "bare_soil|KU|15|270",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3174,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/KU_VH_15_270_467464.tif",
+    "label_id": 26,
+    "acq": "bare_soil|KU|15|270",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3175,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/KU_VV_15_270_419051.tif",
+    "label_id": 26,
+    "acq": "bare_soil|KU|15|270",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3192,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/KU_HH_45_30_716542.tif",
+    "label_id": 26,
+    "acq": "bare_soil|KU|45|30",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3193,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/KU_HV_45_30_770856.tif",
+    "label_id": 26,
+    "acq": "bare_soil|KU|45|30",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3194,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/KU_VH_45_30_272074.tif",
+    "label_id": 26,
+    "acq": "bare_soil|KU|45|30",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3195,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/KU_VV_45_30_848267.tif",
+    "label_id": 26,
+    "acq": "bare_soil|KU|45|30",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3208,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/KU_HH_60_240_914634.tif",
+    "label_id": 26,
+    "acq": "bare_soil|KU|60|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3209,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/KU_HV_60_240_439286.tif",
+    "label_id": 26,
+    "acq": "bare_soil|KU|60|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3210,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/KU_VH_60_240_583806.tif",
+    "label_id": 26,
+    "acq": "bare_soil|KU|60|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3211,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/KU_VV_60_240_425924.tif",
+    "label_id": 26,
+    "acq": "bare_soil|KU|60|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3224,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/X_HH_15_300_794819.tif",
+    "label_id": 26,
+    "acq": "bare_soil|X|15|300",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3225,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/X_HV_15_300_552659.tif",
+    "label_id": 26,
+    "acq": "bare_soil|X|15|300",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3226,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/X_VH_15_300_614142.tif",
+    "label_id": 26,
+    "acq": "bare_soil|X|15|300",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3227,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/JINBEI_SY5033XJH/X_VV_15_300_162569.tif",
+    "label_id": 26,
+    "acq": "bare_soil|X|15|300",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3360,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Jeep_Patriot/KU_HH_15_60_395224.tif",
+    "label_id": 27,
+    "acq": "sandstone|KU|15|60",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3361,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Jeep_Patriot/KU_HV_15_60_712586.tif",
+    "label_id": 27,
+    "acq": "sandstone|KU|15|60",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3362,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Jeep_Patriot/KU_VH_15_60_624201.tif",
+    "label_id": 27,
+    "acq": "sandstone|KU|15|60",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3363,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Jeep_Patriot/KU_VV_15_60_699609.tif",
+    "label_id": 27,
+    "acq": "sandstone|KU|15|60",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3436,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Jeep_Patriot/X_HH_45_150_633116.tif",
+    "label_id": 27,
+    "acq": "sandstone|X|45|150",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3437,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Jeep_Patriot/X_HV_45_150_464256.tif",
+    "label_id": 27,
+    "acq": "sandstone|X|45|150",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3438,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Jeep_Patriot/X_VH_45_150_523494.tif",
+    "label_id": 27,
+    "acq": "sandstone|X|45|150",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3439,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Jeep_Patriot/X_VV_45_150_917797.tif",
+    "label_id": 27,
+    "acq": "sandstone|X|45|150",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3504,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lincoln_MKC/X_HH_15_30_157845.tif",
+    "label_id": 28,
+    "acq": "sandstone|X|15|30",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3505,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lincoln_MKC/X_HV_15_30_126109.tif",
+    "label_id": 28,
+    "acq": "sandstone|X|15|30",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3506,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lincoln_MKC/X_VH_15_30_88685.tif",
+    "label_id": 28,
+    "acq": "sandstone|X|15|30",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3507,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lincoln_MKC/X_VV_15_30_703778.tif",
+    "label_id": 28,
+    "acq": "sandstone|X|15|30",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3552,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/KU_HH_15_120_461931.tif",
+    "label_id": 29,
+    "acq": "bare_soil|KU|15|120",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3553,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/KU_HV_15_120_826849.tif",
+    "label_id": 29,
+    "acq": "bare_soil|KU|15|120",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3554,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/KU_VH_15_120_241868.tif",
+    "label_id": 29,
+    "acq": "bare_soil|KU|15|120",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3555,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/KU_VV_15_120_937861.tif",
+    "label_id": 29,
+    "acq": "bare_soil|KU|15|120",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3604,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_HH_15_240_671919.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|15|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3605,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_HV_15_240_810061.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|15|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3606,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_VH_15_240_827145.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|15|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3607,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_VV_15_240_837134.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|15|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3612,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_HH_30_240_131223.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|30|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3613,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_HV_30_240_295043.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|30|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3614,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_VH_30_240_294416.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|30|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3615,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_VV_30_240_403688.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|30|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3632,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_HH_45_300_11567.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|45|300",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3633,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_HV_45_300_112750.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|45|300",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3634,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_VH_45_300_771682.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|45|300",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3635,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_VV_45_300_413023.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|45|300",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3640,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_HH_60_210_330064.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|60|210",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3641,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_HV_60_210_773709.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|60|210",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3642,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_VH_60_210_550669.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|60|210",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3643,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Lveco_Proud_2009/X_VV_60_210_608882.tif",
+    "label_id": 29,
+    "acq": "bare_soil|X|60|210",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3764,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/MAXUS_V80/KU_HH_30_240_783541.tif",
+    "label_id": 30,
+    "acq": "sandstone|KU|30|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3765,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/MAXUS_V80/KU_HV_30_240_723817.tif",
+    "label_id": 30,
+    "acq": "sandstone|KU|30|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3766,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/MAXUS_V80/KU_VH_30_240_857055.tif",
+    "label_id": 30,
+    "acq": "sandstone|KU|30|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3767,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/MAXUS_V80/KU_VV_30_240_770352.tif",
+    "label_id": 30,
+    "acq": "sandstone|KU|30|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3788,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/MAXUS_V80/KU_HH_60_285_953848.tif",
+    "label_id": 30,
+    "acq": "sandstone|KU|60|285",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3789,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/MAXUS_V80/KU_HV_60_285_540660.tif",
+    "label_id": 30,
+    "acq": "sandstone|KU|60|285",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3790,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/MAXUS_V80/KU_VH_60_285_183890.tif",
+    "label_id": 30,
+    "acq": "sandstone|KU|60|285",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3791,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/MAXUS_V80/KU_VV_60_285_798518.tif",
+    "label_id": 30,
+    "acq": "sandstone|KU|60|285",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3912,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Mitsubishi_Outlander_2003/X_HH_45_90_184065.tif",
+    "label_id": 31,
+    "acq": "sandstone|X|45|90",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3913,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Mitsubishi_Outlander_2003/X_HV_45_90_98782.tif",
+    "label_id": 31,
+    "acq": "sandstone|X|45|90",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3914,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Mitsubishi_Outlander_2003/X_VH_45_90_929004.tif",
+    "label_id": 31,
+    "acq": "sandstone|X|45|90",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3915,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Mitsubishi_Outlander_2003/X_VV_45_90_169298.tif",
+    "label_id": 31,
+    "acq": "sandstone|X|45|90",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3956,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/KU_HH_30_210_717391.tif",
+    "label_id": 32,
+    "acq": "bare_soil|KU|30|210",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3957,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/KU_HV_30_210_164203.tif",
+    "label_id": 32,
+    "acq": "bare_soil|KU|30|210",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3958,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/KU_VH_30_210_175575.tif",
+    "label_id": 32,
+    "acq": "bare_soil|KU|30|210",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3959,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/KU_VV_30_210_676912.tif",
+    "label_id": 32,
+    "acq": "bare_soil|KU|30|210",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3972,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/KU_HH_60_120_56299.tif",
+    "label_id": 32,
+    "acq": "bare_soil|KU|60|120",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3973,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/KU_HV_60_120_680212.tif",
+    "label_id": 32,
+    "acq": "bare_soil|KU|60|120",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3974,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/KU_VH_60_120_827920.tif",
+    "label_id": 32,
+    "acq": "bare_soil|KU|60|120",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3975,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/KU_VV_60_120_503325.tif",
+    "label_id": 32,
+    "acq": "bare_soil|KU|60|120",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 3988,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/X_HH_15_240_642050.tif",
+    "label_id": 32,
+    "acq": "bare_soil|X|15|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 3989,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/X_HV_15_240_902647.tif",
+    "label_id": 32,
+    "acq": "bare_soil|X|15|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 3990,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/X_VH_15_240_92913.tif",
+    "label_id": 32,
+    "acq": "bare_soil|X|15|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 3991,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/X_VV_15_240_326447.tif",
+    "label_id": 32,
+    "acq": "bare_soil|X|15|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4000,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/X_HH_30_270_23639.tif",
+    "label_id": 32,
+    "acq": "bare_soil|X|30|270",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4001,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/X_HV_30_270_500309.tif",
+    "label_id": 32,
+    "acq": "bare_soil|X|30|270",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4002,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/X_VH_30_270_285675.tif",
+    "label_id": 32,
+    "acq": "bare_soil|X|30|270",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4003,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/X_VV_30_270_600380.tif",
+    "label_id": 32,
+    "acq": "bare_soil|X|30|270",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4020,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/X_HH_60_150_355031.tif",
+    "label_id": 32,
+    "acq": "bare_soil|X|60|150",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4021,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/X_HV_60_150_657399.tif",
+    "label_id": 32,
+    "acq": "bare_soil|X|60|150",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4022,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/X_VH_60_150_474547.tif",
+    "label_id": 32,
+    "acq": "bare_soil|X|60|150",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4023,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SDLG_ZL40F/X_VV_60_150_653894.tif",
+    "label_id": 32,
+    "acq": "bare_soil|X|60|150",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4160,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_M3000/KU_HH_45_210_215033.tif",
+    "label_id": 33,
+    "acq": "sandstone|KU|45|210",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4161,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_M3000/KU_HV_45_210_814009.tif",
+    "label_id": 33,
+    "acq": "sandstone|KU|45|210",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4162,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_M3000/KU_VH_45_210_691655.tif",
+    "label_id": 33,
+    "acq": "sandstone|KU|45|210",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4163,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_M3000/KU_VV_45_210_787922.tif",
+    "label_id": 33,
+    "acq": "sandstone|KU|45|210",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4212,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_M3000/X_HH_60_45_948504.tif",
+    "label_id": 33,
+    "acq": "sandstone|X|60|45",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4213,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_M3000/X_HV_60_45_170967.tif",
+    "label_id": 33,
+    "acq": "sandstone|X|60|45",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4214,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_M3000/X_VH_60_45_921542.tif",
+    "label_id": 33,
+    "acq": "sandstone|X|60|45",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4215,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_M3000/X_VV_60_45_882078.tif",
+    "label_id": 33,
+    "acq": "sandstone|X|60|45",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4260,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_X3000/KU_HH_60_15_183475.tif",
+    "label_id": 34,
+    "acq": "sandstone|KU|60|15",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4261,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_X3000/KU_HV_60_15_808714.tif",
+    "label_id": 34,
+    "acq": "sandstone|KU|60|15",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4262,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_X3000/KU_VH_60_15_162455.tif",
+    "label_id": 34,
+    "acq": "sandstone|KU|60|15",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4263,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_X3000/KU_VV_60_15_316949.tif",
+    "label_id": 34,
+    "acq": "sandstone|KU|60|15",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4268,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_X3000/KU_HH_60_285_194965.tif",
+    "label_id": 34,
+    "acq": "sandstone|KU|60|285",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4269,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_X3000/KU_HV_60_285_280792.tif",
+    "label_id": 34,
+    "acq": "sandstone|KU|60|285",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4270,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_X3000/KU_VH_60_285_727042.tif",
+    "label_id": 34,
+    "acq": "sandstone|KU|60|285",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4271,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/SHACMAN_DeLong_X3000/KU_VV_60_285_595859.tif",
+    "label_id": 34,
+    "acq": "sandstone|KU|60|285",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4328,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_1800/KU_HH_15_270_367800.tif",
+    "label_id": 35,
+    "acq": "sandstone|KU|15|270",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4329,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_1800/KU_HV_15_270_525527.tif",
+    "label_id": 35,
+    "acq": "sandstone|KU|15|270",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4330,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_1800/KU_VH_15_270_622464.tif",
+    "label_id": 35,
+    "acq": "sandstone|KU|15|270",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4331,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_1800/KU_VV_15_270_243221.tif",
+    "label_id": 35,
+    "acq": "sandstone|KU|15|270",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4360,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_1800/KU_HH_60_105_385138.tif",
+    "label_id": 35,
+    "acq": "sandstone|KU|60|105",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4361,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_1800/KU_HV_60_105_160100.tif",
+    "label_id": 35,
+    "acq": "sandstone|KU|60|105",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4362,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_1800/KU_VH_60_105_813622.tif",
+    "label_id": 35,
+    "acq": "sandstone|KU|60|105",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4363,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_1800/KU_VV_60_105_86047.tif",
+    "label_id": 35,
+    "acq": "sandstone|KU|60|105",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4432,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/KU_HH_30_150_618031.tif",
+    "label_id": 36,
+    "acq": "bare_soil|KU|30|150",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4433,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/KU_HV_30_150_935007.tif",
+    "label_id": 36,
+    "acq": "bare_soil|KU|30|150",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4434,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/KU_VH_30_150_22257.tif",
+    "label_id": 36,
+    "acq": "bare_soil|KU|30|150",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4435,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/KU_VV_30_150_499273.tif",
+    "label_id": 36,
+    "acq": "bare_soil|KU|30|150",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4444,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/KU_HH_45_150_627679.tif",
+    "label_id": 36,
+    "acq": "bare_soil|KU|45|150",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4445,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/KU_HV_45_150_309857.tif",
+    "label_id": 36,
+    "acq": "bare_soil|KU|45|150",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4446,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/KU_VH_45_150_80464.tif",
+    "label_id": 36,
+    "acq": "bare_soil|KU|45|150",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4447,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/KU_VV_45_150_395718.tif",
+    "label_id": 36,
+    "acq": "bare_soil|KU|45|150",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4448,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/KU_HH_45_300_562877.tif",
+    "label_id": 36,
+    "acq": "bare_soil|KU|45|300",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4449,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/KU_HV_45_300_82790.tif",
+    "label_id": 36,
+    "acq": "bare_soil|KU|45|300",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4450,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/KU_VH_45_300_486529.tif",
+    "label_id": 36,
+    "acq": "bare_soil|KU|45|300",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4451,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/KU_VV_45_300_245074.tif",
+    "label_id": 36,
+    "acq": "bare_soil|KU|45|300",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4488,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/X_HH_45_90_744125.tif",
+    "label_id": 36,
+    "acq": "bare_soil|X|45|90",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4489,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/X_HV_45_90_890999.tif",
+    "label_id": 36,
+    "acq": "bare_soil|X|45|90",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4490,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/X_VH_45_90_118312.tif",
+    "label_id": 36,
+    "acq": "bare_soil|X|45|90",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4491,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/X_VV_45_90_975767.tif",
+    "label_id": 36,
+    "acq": "bare_soil|X|45|90",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4508,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/X_HH_60_240_856287.tif",
+    "label_id": 36,
+    "acq": "bare_soil|X|60|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4509,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/X_HV_60_240_312148.tif",
+    "label_id": 36,
+    "acq": "bare_soil|X|60|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4510,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/X_VH_60_240_84889.tif",
+    "label_id": 36,
+    "acq": "bare_soil|X|60|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4511,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/WAW_Aochi_Hongrui/X_VV_60_240_37855.tif",
+    "label_id": 36,
+    "acq": "bare_soil|X|60|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4636,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Wuling_Rongguang_V/KU_HH_45_90_99530.tif",
+    "label_id": 37,
+    "acq": "sandstone|KU|45|90",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4637,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Wuling_Rongguang_V/KU_HV_45_90_230889.tif",
+    "label_id": 37,
+    "acq": "sandstone|KU|45|90",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4638,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Wuling_Rongguang_V/KU_VH_45_90_896009.tif",
+    "label_id": 37,
+    "acq": "sandstone|KU|45|90",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4639,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Wuling_Rongguang_V/KU_VV_45_90_147251.tif",
+    "label_id": 37,
+    "acq": "sandstone|KU|45|90",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4676,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Wuling_Rongguang_V/X_HH_30_330_828821.tif",
+    "label_id": 37,
+    "acq": "sandstone|X|30|330",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4677,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Wuling_Rongguang_V/X_HV_30_330_912761.tif",
+    "label_id": 37,
+    "acq": "sandstone|X|30|330",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4678,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Wuling_Rongguang_V/X_VH_30_330_869383.tif",
+    "label_id": 37,
+    "acq": "sandstone|X|30|330",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4679,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Wuling_Rongguang_V/X_VV_30_330_280208.tif",
+    "label_id": 37,
+    "acq": "sandstone|X|30|330",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4776,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Yangzi_YZK6590XCA/X_HH_45_90_427424.tif",
+    "label_id": 38,
+    "acq": "sandstone|X|45|90",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4777,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Yangzi_YZK6590XCA/X_HV_45_90_544867.tif",
+    "label_id": 38,
+    "acq": "sandstone|X|45|90",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4778,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Yangzi_YZK6590XCA/X_VH_45_90_392145.tif",
+    "label_id": 38,
+    "acq": "sandstone|X|45|90",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4779,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Yangzi_YZK6590XCA/X_VV_45_90_409304.tif",
+    "label_id": 38,
+    "acq": "sandstone|X|45|90",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4820,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Yutong_ZK6120HY1/KU_HH_30_240_668789.tif",
+    "label_id": 39,
+    "acq": "sandstone|KU|30|240",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4821,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Yutong_ZK6120HY1/KU_HV_30_240_223921.tif",
+    "label_id": 39,
+    "acq": "sandstone|KU|30|240",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4822,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Yutong_ZK6120HY1/KU_VH_30_240_857033.tif",
+    "label_id": 39,
+    "acq": "sandstone|KU|30|240",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4823,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Yutong_ZK6120HY1/KU_VV_30_240_550107.tif",
+    "label_id": 39,
+    "acq": "sandstone|KU|30|240",
+    "polarization": "VV"
+  },
+  {
+    "phase1_index": 4828,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Yutong_ZK6120HY1/KU_HH_45_90_278677.tif",
+    "label_id": 39,
+    "acq": "sandstone|KU|45|90",
+    "polarization": "HH"
+  },
+  {
+    "phase1_index": 4829,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Yutong_ZK6120HY1/KU_HV_45_90_706075.tif",
+    "label_id": 39,
+    "acq": "sandstone|KU|45|90",
+    "polarization": "HV"
+  },
+  {
+    "phase1_index": 4830,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Yutong_ZK6120HY1/KU_VH_45_90_763859.tif",
+    "label_id": 39,
+    "acq": "sandstone|KU|45|90",
+    "polarization": "VH"
+  },
+  {
+    "phase1_index": 4831,
+    "tif": "/myfile/dataset/ATRNet-STAR/Ground_Range/Amplitude_8bit/amplitude/EOC_scene/train/Yutong_ZK6120HY1/KU_VV_45_90_817790.tif",
+    "label_id": 39,
+    "acq": "sandstone|KU|45|90",
+    "polarization": "VV"
+  }
+]

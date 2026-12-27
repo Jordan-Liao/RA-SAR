@@ -1,0 +1,1 @@
+{'test': {'chips': 3264, 'groups': 32, 'classes': 40, 'azimuth_slots': [0, 11]}, 'calibration': {'chips': 3264, 'groups': 32, 'classes': 40, 'azimuth_slots': [2, 3]}, 'train': {'chips': 8160, 'groups': 80, 'classes': 40, 'azimuth_slots': [5, 6, 7, 8, 9]}, 'embargo': {'chips': 4896, 'groups': 48, 'classes': 40, 'azimuth_slots': [1, 4, 10]}}

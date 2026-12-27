@@ -1,0 +1,22 @@
+{
+  "seed": 2026122703,
+  "metadata": "/myfile/projects/r4_decomp_3arm_20261225/p0/split.csv",
+  "azimuth_slot_width": 30,
+  "relative_slots": {
+    "test": [0, 1],
+    "calibration": [3, 4],
+    "train": [6, 7, 8, 9, 10],
+    "embargo": [2, 5, 11]
+  },
+  "backbone_epochs": 30,
+  "backbone_batch": 128,
+  "backbone_lr": 0.002,
+  "risk_epochs": 15,
+  "risk_batch": 4096,
+  "risk_lr": 0.002,
+  "weight_decay": 0.001,
+  "risk_beta": 3.0,
+  "occlusion_groups_all": true,
+  "occlusion_max_keys_per_group": 2,
+  "bootstrap_draws": 2000
+}

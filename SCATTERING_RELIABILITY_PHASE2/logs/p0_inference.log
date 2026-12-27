@@ -1,0 +1,59 @@
+mkdir -p failed for path /logs/runtime: [Errno 13] Permission denied: '/logs'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-8x6yoz79 because there was an issue with MPLCONFIGDIR (/logs/runtime); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+============================================================================
+MASTER SPLIT: Scanning Source XMLs & Building Disjoint Partition
+============================================================================
+Total 1-to-1 matched HH pairs: 4896 across 192 acquisitions
+  master_train: 112 acqs {'bare_soil': 56, 'sandstone': 56}
+  master_val  : 32 acqs {'sandstone': 16, 'bare_soil': 16}
+  master_test : 48 acqs {'sandstone': 24, 'bare_soil': 24}
+Starting 384 chips, 48 groups, two masks, two restorations
+P0 8/384 images | 3.5s
+P0 16/384 images | 6.6s
+P0 24/384 images | 9.6s
+P0 32/384 images | 12.6s
+P0 40/384 images | 15.6s
+P0 48/384 images | 18.7s
+P0 56/384 images | 21.7s
+P0 64/384 images | 24.8s
+P0 72/384 images | 27.9s
+P0 80/384 images | 30.9s
+P0 88/384 images | 33.9s
+P0 96/384 images | 37.0s
+P0 104/384 images | 40.0s
+P0 112/384 images | 43.1s
+P0 120/384 images | 46.1s
+P0 128/384 images | 49.2s
+P0 136/384 images | 52.2s
+P0 144/384 images | 55.2s
+P0 152/384 images | 58.2s
+P0 160/384 images | 61.2s
+P0 168/384 images | 64.3s
+P0 176/384 images | 67.3s
+P0 184/384 images | 70.3s
+P0 192/384 images | 73.4s
+P0 200/384 images | 76.4s
+P0 208/384 images | 79.6s
+P0 216/384 images | 82.6s
+P0 224/384 images | 85.7s
+P0 232/384 images | 88.7s
+P0 240/384 images | 91.7s
+P0 248/384 images | 94.8s
+P0 256/384 images | 97.8s
+P0 264/384 images | 100.9s
+P0 272/384 images | 103.9s
+P0 280/384 images | 107.0s
+P0 288/384 images | 110.0s
+P0 296/384 images | 113.1s
+P0 304/384 images | 116.1s
+P0 312/384 images | 119.1s
+P0 320/384 images | 122.2s
+P0 328/384 images | 125.2s
+P0 336/384 images | 128.3s
+P0 344/384 images | 131.3s
+P0 352/384 images | 134.4s
+P0 360/384 images | 137.4s
+P0 368/384 images | 140.5s
+P0 376/384 images | 143.5s
+P0 384/384 images | 146.6s

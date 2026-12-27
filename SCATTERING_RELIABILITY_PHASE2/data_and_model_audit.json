@@ -1,0 +1,726 @@
+{
+  "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.31",
+  "first_phase": {
+    "inputs_and_artifact_manifest": "/myfile/mycode/eoc_saratrx/SCATTERING_RELIABILITY_VALIDATION/data_and_model_audit.json",
+    "archive_git_commit": "7a9fff9",
+    "verified_all_original_artifacts": 37,
+    "verified_original_artifact_sha256": {
+      "figures/directional_attention_joint.pdf": "298832a83c7ede4bf4062da1e157e57b5c0f09d3b0f2ebb6ab165ea4eaa818ad",
+      "figures/directional_risk_distributions.pdf": "bc994d13d3b64022b6a81bf15c6aeff2cc68bb067b068b49707f25b7206d9563",
+      "figures/directional_risk_reliability.pdf": "22ebdf19b3b323188fcd56d17da958ca1d61bb0013356be16399f5fa1a9e144e",
+      "figures/directional_traceable_examples.pdf": "966acd7ba28ffdbafc758cacb73ba172ab6643e84f530b3c539eec892f35fe3d",
+      "figures/factorial_top1.pdf": "b8b873f7532fe0ee7b7eec70170a8bc40abe0b89d539fdfcaefd6ce81940d6ee",
+      "figures/oblique_wall_attention_joint.pdf": "2492da6a176fc76f028e212fd7e9b016511760ffef0c20cfd8d43152e89599ba",
+      "figures/oblique_wall_risk_distributions.pdf": "e494d0f2cd619f94a856cda5073f002720ddb2003f7b0c41714484d4b7cc76d4",
+      "figures/oblique_wall_risk_reliability.pdf": "007250d6566571dec6dbf751dd9e120ee988371d6ec6d9ab5de8355e09cf8490",
+      "figures/oblique_wall_traceable_examples.pdf": "d9926ae69f79e337bd2e1387d1c43ece05702fb5404b6f6bfc8ca7d94dda0d6e",
+      "logs/analyze_factorial.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "logs/analyze_panels.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "logs/audit_stage7.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "logs/factorial.log": "560942bf369217eb099c587162ec08c247c1e39caee6d2b6a269c86c1bfc1c75",
+      "logs/panels.log": "57cf09ce70c47ba9a9fb189d1462637951102a52afa59366623d8602a682565a",
+      "logs/same_weight_pool.log": "5394e347085361084023bb728661dffdde68bc1379dfdb55c43862d2f472a3f4",
+      "logs/verify_coordinates.log": "48a74350d0c96fd917972f4c698ed2ffc83fa9994d41d56b2a23d5a54f5821f9",
+      "results/coordinate_and_count_checks.json": "242c9317c3f6a19d0c10c724f5b2f82935ec1557cdd33eee1b213cf85286169c",
+      "results/directional.npz": "073ea177a556a7cb1a07930c66d03fd36203747a1ba1f257d65aa8d9dd1761e6",
+      "results/experiment_1_regions.csv": "0e87f26346db7f8efc1fc994f7223eade22192fc7fbd194f375578731777a2be",
+      "results/experiment_1_risk_bins.csv": "4df1a61c2d7c0a00391a1fd0c10b8118f8276166efb2241a0531f39b34c26d04",
+      "results/experiment_2_factorial.csv": "068394bf0878398a88a133865a8b9ef3982147d45b8841ddffe7cc2eac0d8794",
+      "results/experiment_2_factorial.json": "df488a01e49999966b1be9d072e0c46cc703dae525ade9f6cdc55b78a96d0723",
+      "results/experiment_4_contrasts.csv": "c483bc03613a58c9b08d3ebf1cb3613d4080ebd7551c5b9a5060db5e3a635e40",
+      "results/experiment_4_source_same_weight_pool.json": "347b0166ebb31043ff08edbcd6c9a33a79d7e11c76839a0136e81442404d6fbc",
+      "results/experiment_4_source_same_weight_pool.npz": "dc0ca1c84c2c3582faada806d1a0146b5866923e841415bf5360ca46ea5a3de7",
+      "results/experiment_4_stage7_audit.json": "526e933622588821fc9320198e196778b1861954e3611fb8c2f7bc854fffb4f9",
+      "results/experiment_4_top1.csv": "96c5938dd15be5c4969e74b72a408443e317ea5019905939f9631bbf80b8308b",
+      "results/experiments_1_3.json": "135838af5e010ce7c4a7da1542df2c3c224a70bd103243fc1bce30508594e0c5",
+      "results/experiments_1_3_correlations.csv": "48b59cd6af1f843b5da6c4d847ae5f1ae802093e69f84506fadc7e7ed5f1fe39",
+      "results/factorial.npz": "a7e2aca6c93cee5696d9a671d7962558fd48441b83cfd817bae2e4dbd894ea11",
+      "results/oblique_wall.npz": "eee4d747697b436728c60ecbaa33a7c6dd41069c752281a1d581c7644ba586ff",
+      "scripts/analyze.py": "b84c57b3bb7a59521afe480d5be2bc4a8fb4f13e34cc597f46f230716c3dc839",
+      "scripts/audit_inputs.py": "1803d50360a62572d7e90d17e214fbb800278e392d2cec37bca361c3f1bb4df5",
+      "scripts/audit_stage7.py": "01b1130a049d773acc786cef1b44b79da4cae980e5d519fd085ae65236bacd6d",
+      "scripts/run.py": "2a535efccd3fad4ef4c27d8b75019b0d9d86ae8538be8639050ef09335b49385",
+      "scripts/same_weight_pool.py": "05ef2802dc835e0fec2754827f10076ffd16debb172757b167087d3470608d83",
+      "scripts/verify_coordinates.py": "61e8006ea8dee8716328d334b710b351483a2695cf5905853df5d33a2fce2fde"
+    }
+  },
+  "registration": {
+    "time_local": "2026-12-27T14:00:51+08:00",
+    "p0": "configs/p0_pre_inference.sha256 and p0_retry.sha256",
+    "p1": "configs/p1_pre_inference.sha256",
+    "p2": "configs/p2_pre_training.sha256, results/p2/freeze.json"
+  },
+  "p0": {
+    "sha256": {
+      "/myfile/mycode/eoc_saratrx/SCATTERING_RELIABILITY_VALIDATION/results/directional.npz": "073ea177a556a7cb1a07930c66d03fd36203747a1ba1f257d65aa8d9dd1761e6",
+      "/myfile/mycode/eoc_saratrx/SCATTERING_RELIABILITY_VALIDATION/results/oblique_wall.npz": "eee4d747697b436728c60ecbaa33a7c6dd41069c752281a1d581c7644ba586ff",
+      "/myfile/mycode/eoc_saratrx/CL-SIPC/权重/Lean_R4.pth": "9184a3a37a91b06e87f1111243c822be647a4e07a79756f93363bfb640842f53",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage7_final_source_locked_20261128/stage7_pre_target_amendment_manifest.json": "09e589a42c270ed81a613c536d0f85a561e62ea56f27b1077c957c4c8e91e8e4",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage7_final_source_locked_20261128/stage7_pre_target_freeze_manifest.json": "9919d07a74c889647e771eabdf7711cc00d5852e6cdd6e5d7b9aa1adacfde9b6",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage0r_replication/00b_stage0r_replication.py": "8ad0e4597c3612e1fd9ab7692bed5c14dc5564b24e73afaa4f99ddd75be7ebb5",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2a1_data.py": "381a7c1ea367ff6dcafe0da0aa5f449b5c2a136b16ad4e2c5ddb12112c2c379d",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2a1_run.py": "b5f3a3b9bfad0d587821819cb477ae3e0bbe45efd8820b4eb4eec40ec84d4042",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2a2_train_and_freeze.py": "d30cc25366b36908563838759ce8e738ae44dc79ac550544deb4be874ecc85c5",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2b_oneshot_target_eval.py": "27a344371f7c9380e0259054f0acfd570f87753de975b067b84e97d71440c816",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2c_native_bridge_20261127/stage2c_eval_frozen.py": "8ff0172393ade65c01218258676ab867b02aa69edb9d5aa56ae2df4a447e2f00",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2c_native_bridge_20261127/stage2c_native_bridge.py": "782837bc6afc9d7a95a639e0f431649f879a559dbb0745cf74b1188c1d086ca8",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2d_oracle_reversal_gate_20261127/stage2d_oracle_reversal_gate.py": "47e0c596b46275b10c9e30330fd0c9125f15685d4ce0935edb788de5a3552aed",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/stage2e_cloudhead_v2.py": "4f96dde75f4f7ff492372b34ca574ee96dd687feac67696be22101f946ec1b19",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2f_universal_beta_and_target_20261127/smallcar_confusion_audit.py": "5b91360697665e34b3b409a800fcb6902f0168b1be8c83ac9bb15e9012369cb5",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2f_universal_beta_and_target_20261127/stage2f_universal_beta_and_target.py": "3f4529450d6b0c6681ffc8869ce567739f6360ea12baf3f80bd1bd9eb9f7ca7a",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage3a_cotrain_3seed_20261127/stage3a_cotrain_3seed.py": "8d802c120f1d61ff97cc08c1ebf64921a89baa440028589080d8059574790165",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage3a_cotrain_3seed_20261127/stage3a_phase2_eval_frozen.py": "ee0958e89f1775aa5b954547932f6946896822c8d526411c7bbc60d8ae2afd27",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage4a_lean_r4_dynamic_m1_20261128/stage4a_lean_r4_dynamic_m1.py": "22a7d0217e97cd2c0ed8838565cf8b3f227cc7b5e00583c0aff2fdec0f959312",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage5_full_3stage_hmt_20261128/stage5_full_3stage_hmt.py": "076e7d10a1c24179332309b71790a3d52e85b068c6855c6bcf165b982ff75611",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage6_paper_complete_hmt_20261128/stage6b_unified_champion_and_audit.py": "af9af7482d17a03415cb12e138293f1e19dbdbcf1efd76be68bbcc637f9742e1",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage6_paper_complete_hmt_20261128/stage6_paper_complete_hmt.py": "609b55c4e2f52d495c36e96b490b612caa182d8aebcc8944aa308a0927715dcc",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage7_final_source_locked_20261128/stage7a_amendment_and_falsification.py": "c54c2a44dbed9ac9df90f903320c9a3fc224a8029629e008445ebca37ce3561c",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage7_final_source_locked_20261128/stage7a_source_attribution_and_freeze.py": "873472bc1550c4f7ec274459a87659a632aa89047d068b7e34c7f0bd973508cd",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage7_final_source_locked_20261128/stage7b_oneshot_frozen_target_eval.py": "4c77d961f5904465f45f6dfa542892bffc8003878ee8415640aa0f657a6bc5a8"
+    },
+    "r4_checkpoint_sha256": "9184a3a37a91b06e87f1111243c822be647a4e07a79756f93363bfb640842f53",
+    "class_names": [
+      "Buick_Excelle_GT",
+      "Buick_GL8",
+      "CNHTC_HOWO",
+      "Chang'an_CS75_Plus",
+      "Chang'an_Starlight_4500",
+      "Changfeng_Cheetah_CFA6473C",
+      "Changlin_8228-5",
+      "Chery_Arrizo 5",
+      "Chery_qq3",
+      "Chevrolet_Blazer_1998",
+      "Dongfeng_Duolika",
+      "Dongfeng_EQ6608LTV",
+      "Dongfeng_Forthing_Lingzhi",
+      "Dongfeng_Tianjin_DFH2200B",
+      "Dongfeng_Tianjin_KR230",
+      "FAW_J6P",
+      "FAW_Jiabao_T51",
+      "Foton_BJ1045V9JB5-54",
+      "Great_Wall_Voleex_C50",
+      "Great_Wall_poer",
+      "Hawtai_EV160B",
+      "Hongqi_CA7180A3E",
+      "Hongqi_h5",
+      "Huanghai_N1",
+      "Hyundai_HLF25_II",
+      "JAC_Junling",
+      "JINBEI_SY5033XJH",
+      "Jeep_Patriot",
+      "Lincoln_MKC",
+      "Lveco_Proud_2009",
+      "MAXUS_V80",
+      "Mitsubishi_Outlander_2003",
+      "SDLG_ZL40F",
+      "SHACMAN_DeLong_M3000",
+      "SHACMAN_DeLong_X3000",
+      "WAW_Aochi_1800",
+      "WAW_Aochi_Hongrui",
+      "Wuling_Rongguang_V",
+      "Yangzi_YZK6590XCA",
+      "Yutong_ZK6120HY1"
+    ],
+    "logit_permutation": [
+      3,
+      15,
+      34,
+      11,
+      13,
+      12,
+      38,
+      2,
+      1,
+      10,
+      33,
+      19,
+      16,
+      26,
+      27,
+      30,
+      23,
+      24,
+      4,
+      21,
+      0,
+      5,
+      6,
+      22,
+      35,
+      29,
+      36,
+      7,
+      9,
+      37,
+      17,
+      8,
+      39,
+      31,
+      28,
+      25,
+      32,
+      14,
+      18,
+      20
+    ],
+    "devices": [
+      "NVIDIA H100 PCIe"
+    ],
+    "torch": "2.10.0+cu128",
+    "paired_grid_rows_recounted": 49152,
+    "amp": "bfloat16 reference; FP16 stem cache in matched SDPA conditions",
+    "source_only_target_reads": 0,
+    "diagnostics": {
+      "clean_comparison_to_phase1": {
+        "argmax_agreement": 1.0,
+        "mean_abs_logit_diff": 0.0,
+        "max_abs_logit_diff": 0.0
+      },
+      "directional": {
+        "spatial_validation_view_count": 256,
+        "type_I_positive_with_attention_reduced": {
+          "mean": 0.6486516924171016,
+          "lo": 0.6231934663123616,
+          "hi": 0.6712336303305675,
+          "n": 383,
+          "groups": 48
+        },
+        "positive_matched_backend_restoration": {
+          "mean": 0.4356696329656058,
+          "lo": 0.41229098920316204,
+          "hi": 0.4613270082935123,
+          "n": 383,
+          "groups": 48
+        },
+        "attention_and_gain_reduced_given_positive_matched_gain": {
+          "mean": 0.40532970492320086,
+          "lo": 0.37609055461759944,
+          "hi": 0.43488824366040985,
+          "n": 369,
+          "groups": 48
+        },
+        "note": "Conditional descriptive overlap. Lower relative attention or restoration gain does not establish loss of correct classification."
+      },
+      "oblique_wall": {
+        "spatial_validation_view_count": 256,
+        "type_I_positive_with_attention_reduced": {
+          "mean": 0.7573953785730644,
+          "lo": 0.7279933007267065,
+          "hi": 0.7846583779799882,
+          "n": 363,
+          "groups": 48
+        },
+        "positive_matched_backend_restoration": {
+          "mean": 0.46296007711296966,
+          "lo": 0.4282398695074679,
+          "hi": 0.49703192028973275,
+          "n": 363,
+          "groups": 48
+        },
+        "attention_and_gain_reduced_given_positive_matched_gain": {
+          "mean": 0.4666132234822331,
+          "lo": 0.41479850847608596,
+          "hi": 0.5169533528388243,
+          "n": 313,
+          "groups": 48
+        },
+        "note": "Conditional descriptive overlap. Lower relative attention or restoration gain does not establish loss of correct classification."
+      }
+    }
+  },
+  "p1": {
+    "scene_sizes": {
+      "factory": 31843,
+      "urban": 41901,
+      "woodland": 4047
+    },
+    "r4_checkpoint_sha256": "9184a3a37a91b06e87f1111243c822be647a4e07a79756f93363bfb640842f53",
+    "local_checkpoint": "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage5_full_3stage_hmt_20261128/seed20261128_L3_PairInv_CDAN.pt",
+    "local_checkpoint_sha256": "b62d3f20a423a29c43ac9bfa3cf2da78c00c303a49dc563172694ffb79654070",
+    "m1_sha256": {
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/M1_MLP_v2/Ea.pt": "ce508b1ebe5d4ce9b5f0fb73f6e20e6e993a222d173c8dda144ebedb1f89164a",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/M1_MLP_v2/Ed_fix4.pt": "560f2234410bb4f0631ee5b637eb391e98d26414d7b4a8ee14be3f0c5af771b7",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/M1_MLP_v2/Ed_rand.pt": "a8957498a2f5b992ef67b33d91c48b88c17b492d161423fe5ffadcabd685cd54",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/M1_MLP_v2/feature_scalers.npz": "ec491e9147ee0b8f21a582e83dba735a741d7744b20bcc61b2ccae4d45a1dbc1",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/M1_MLP_v2/frozen_heads.json": "19e6acc5d28ad00720ce1a6e752c5e3093c9a891d9c743fcf243f6d907c3fc9d",
+      "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/M1_MLP_v2/LG.pt": "ab2939e62c3eee68a47013d5feae0fa76c330a3171023f86ce8dc1839c729d6b"
+    },
+    "manifest_sha256": [
+      "9919d07a74c889647e771eabdf7711cc00d5852e6cdd6e5d7b9aa1adacfde9b6",
+      "09e589a42c270ed81a613c536d0f85a561e62ea56f27b1077c957c4c8e91e8e4"
+    ],
+    "calibration": {
+      "T_g": 0.4775,
+      "T_l": 1.0511,
+      "T_l_ens_meanlogits": 0.9709,
+      "CalStatic_BestA": {
+        "a0": 0.8,
+        "val_b": 0.63588
+      },
+      "Locked_Gate": {
+        "a0": 1.0,
+        "br": 0.0,
+        "bu": 1.5,
+        "val_b": 0.63715,
+        "val_a": 0.93975
+      },
+      "CalStatic_SameA": {
+        "a0": 1.0,
+        "br": 0.0,
+        "bu": 0.0,
+        "val_b": 0.63445
+      },
+      "Explicit_Probe_Br1_SameABu": {
+        "a0": 1.0,
+        "br": 1.0,
+        "bu": 1.5,
+        "val_b": 0.63685,
+        "val_a": 0.93852
+      }
+    },
+    "source_mean": 0.03272127591673387,
+    "global_constant_identity": "G2 and G3 have zero spatial effect after interior-weighted centering. Grouped logits use exact zero.",
+    "local_constant_identity": "L2 is analytically and numerically equivalent to L0 after within-crop centering.",
+    "scope": "Previously evaluated benchmark; target labels consumed only as archived evaluation metadata.",
+    "target_pixels_in_mechanism_audit": 77791,
+    "target_label_use": "Out-of-model archive alignment and evaluation only.",
+    "target_hyperparameter_selection": false,
+    "model_weight_updates": false,
+    "archive_comparison": {
+      "factory": {
+        "archive_prediction_agreement": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "archive_mean_absolute_logit_difference": [
+          1.052903695220736e-13,
+          1.6378501473904988e-13,
+          8.84581481841451e-07
+        ],
+        "archive_max_absolute_logit_difference": [
+          2.9802322387695312e-08,
+          2.9802322387695312e-08,
+          0.03125
+        ],
+        "constant_center_max": 8.940696716308594e-08
+      },
+      "urban": {
+        "archive_prediction_agreement": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "archive_mean_absolute_logit_difference": [
+          1.4891915283386792e-13,
+          8.001626162872089e-14,
+          1.3063049664197024e-05
+        ],
+        "archive_max_absolute_logit_difference": [
+          2.9802322387695312e-08,
+          2.9802322387695312e-08,
+          0.03125
+        ],
+        "constant_center_max": 5.960464477539063e-08
+      },
+      "woodland": {
+        "archive_prediction_agreement": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "archive_mean_absolute_logit_difference": [
+          0.0,
+          0.0,
+          2.1979517441650387e-06
+        ],
+        "archive_max_absolute_logit_difference": [
+          0.0,
+          0.0,
+          0.015625
+        ],
+        "constant_center_max": 8.940696716308594e-08
+      }
+    },
+    "reader": "Archived sorted TIFF relative paths.",
+    "local_interpretation": "Same trained S5-L3 checkpoint, input crop, global logits and gate parameters; neutralized risk is an inference intervention."
+  },
+  "p2": {
+    "lineage": {
+      "source_inventory_metadata": "/myfile/projects/r4_decomp_3arm_20261225/p0/split.csv",
+      "source_inventory_sha256": "1eab5e96ccdda267be668886333233f88a4cfd08d9dad1ef4eb6b5d48def6264",
+      "historical_b2_training_all_source": true,
+      "b2_historical_split_config": "/myfile/mycode/eoc_saratrx/CL-SIPC/代码/历史骨干/B2_split_config.json",
+      "phase1_clean_images_present_in_b2_training_inventory": 4896,
+      "phase1_source_acquisitions": 48,
+      "historical_m1_split": {
+        "master_train": 112,
+        "master_calibration": 32,
+        "master_test": 48,
+        "fit": "master_train; scaler fits",
+        "checkpoint_temperature": "master_val"
+      },
+      "historical_global_and_gate_calibration": "Stage 7 source pre-target freeze and amendment. Source-derived; old EOC benchmark repeatedly evaluated.",
+      "pretraining": {
+        "checkpoint": "186K_notest/checkpoint-600.pth",
+        "sample_level_manifest_verified": false,
+        "evidence_limit": "The directory name cannot establish membership of particular source acquisitions."
+      },
+      "alternative_checkpoint_candidates": {
+        "r4_decomp": {
+          "protocol": "/myfile/projects/r4_decomp_3arm_20261225/p0/protocol.yaml",
+          "known_group_split": "160 train / 32 repeatedly used validation",
+          "pretraining": "same 186K_notest lineage; no verified third set"
+        },
+        "saratrx_decomp_16k": {
+          "freeze": "/myfile/projects/saratrx_decomp_16k_20261225/results/pre_target_freeze_manifest.json",
+          "known_group_split": "validation used for best-model selection",
+          "used_EOC_benchmark": true
+        }
+      },
+      "other_atrnet_variants": {
+        "EOC_azimuth/train": {
+          "files": 18636,
+          "exact_class_and_basename_matches_to_scene_train": 4576,
+          "lineage_verified_independent": false
+        },
+        "EOC_azimuth/test": {
+          "files": 78739,
+          "exact_class_and_basename_matches_to_scene_train": 15008,
+          "lineage_verified_independent": false
+        },
+        "EOC_band/train": {
+          "files": 27711,
+          "exact_class_and_basename_matches_to_scene_train": 9792,
+          "lineage_verified_independent": false
+        },
+        "EOC_band/test": {
+          "files": 27763,
+          "exact_class_and_basename_matches_to_scene_train": 9792,
+          "lineage_verified_independent": false
+        },
+        "EOC_depression/train": {
+          "files": 22520,
+          "exact_class_and_basename_matches_to_scene_train": 4896,
+          "lineage_verified_independent": false
+        },
+        "EOC_depression/test": {
+          "files": 74855,
+          "exact_class_and_basename_matches_to_scene_train": 14688,
+          "lineage_verified_independent": false
+        },
+        "EOC_pol/train": {
+          "files": 24361,
+          "exact_class_and_basename_matches_to_scene_train": 4896,
+          "lineage_verified_independent": false
+        },
+        "EOC_pol/test": {
+          "files": 73014,
+          "exact_class_and_basename_matches_to_scene_train": 14688,
+          "lineage_verified_independent": false
+        },
+        "SOC_40classes/train": {
+          "files": 68091,
+          "exact_class_and_basename_matches_to_scene_train": 13747,
+          "lineage_verified_independent": false
+        },
+        "SOC_40classes/test": {
+          "files": 29284,
+          "exact_class_and_basename_matches_to_scene_train": 5837,
+          "lineage_verified_independent": false
+        },
+        "SOC_50classes/train": {
+          "files": 18071,
+          "exact_class_and_basename_matches_to_scene_train": 2819,
+          "lineage_verified_independent": false
+        },
+        "SOC_50classes/test": {
+          "files": 17603,
+          "exact_class_and_basename_matches_to_scene_train": 2806,
+          "lineage_verified_independent": false
+        }
+      },
+      "other_sar_datasets": {
+        "paths": [
+          "/myfile/dataset/ATRNet-STAR",
+          "/myfile/dataset/COMPLEX_PROB_BODY_P0S_20261110",
+          "/myfile/dataset/DIOR",
+          "/myfile/dataset/HRSID_JPG",
+          "/myfile/dataset/HRSID_interference",
+          "/myfile/dataset/NEW_WORK",
+          "/myfile/dataset/RSAR",
+          "/myfile/dataset/SAMPLE_dataset_public-master",
+          "/myfile/dataset/SARCLIP",
+          "/myfile/dataset/SIMDATA_ship",
+          "/myfile/dataset/SIMDATA_ship_interference",
+          "/myfile/dataset/__MACOSX",
+          "/myfile/dataset/aircraft1point0",
+          "/myfile/dataset/hrsid",
+          "/myfile/dataset/srsdd",
+          "/myfile/dataset/srsdd_interference"
+        ],
+        "assessed": "Other ship/aircraft and MSTAR datasets have distinct class protocols; no matching independent 40-class paired set was established."
+      },
+      "archive_phase1_scope": "source-only new inference; real-target archived audit",
+      "independent_historical_checkpoint_found": false,
+      "new_independent_split": {
+        "slot_rotation": 11,
+        "parts": {
+          "test": {
+            "chips": 3264,
+            "groups": 32,
+            "classes": 40,
+            "azimuth_slots": [
+              0,
+              11
+            ]
+          },
+          "calibration": {
+            "chips": 3264,
+            "groups": 32,
+            "classes": 40,
+            "azimuth_slots": [
+              2,
+              3
+            ]
+          },
+          "train": {
+            "chips": 8160,
+            "groups": 80,
+            "classes": 40,
+            "azimuth_slots": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "embargo": {
+            "chips": 4896,
+            "groups": 48,
+            "classes": 40,
+            "azimuth_slots": [
+              1,
+              4,
+              10
+            ]
+          }
+        },
+        "full_decoded_pixel_digests": 19584,
+        "cross_partition_duplicate_pixels": 0,
+        "group_intersections": 0,
+        "all_polarizations_grouped": true,
+        "donors_in_new_pairs": false,
+        "group_separation": "Three 30-degree embargo slots separate the used partitions"
+      }
+    },
+    "test_seal": {
+      "model_sha256": {
+        "backbone.pt": "9e554e4d1f6cc3014f500405ce8afb16034efd03db1cf54d7fdb460f32210248",
+        "ea.pt": "6696b1022a7562bb8f9cb23c55d427bdd85e7d89490c747eb20a5cf88b467d25",
+        "ea_normalization.npz": "2d1010b4b1272cdeaee4feed375f5ec6affe945570b00bfc57e641ccef141bcc"
+      },
+      "config_sha256": "1ca28b27e5f03b266676b6bee3e14db163e71050241d4607d0ed23287e101cb4",
+      "split_sha256": "4e6bb4b6c3b26d2c694c964a796fb1b71b9b9ab514b1d7177429a9170c3454bd",
+      "code_sha256": "1ec2d66ffe79fc527fdb0c50dda5b114b909b113c330d922ac49230e905ea2d3",
+      "calibration_top1": {
+        "clean": 0.20741421568627452,
+        "wall": 0.1724877450980392
+      },
+      "calibration_risk_cross_entropy": 0.6830291748046875,
+      "train_chips": 8160,
+      "calibration_chips": 3264,
+      "test_chips_used_in_training_or_calibration": 0,
+      "pretraining": "random initialization for both models",
+      "synthesis": "No donor, no AGC and no shift; only source amplitude pixels."
+    },
+    "test_images": 3264,
+    "test_groups": 32,
+    "attribution_images": 256,
+    "heldout_with_respect_to": "Both freshly initialized P2 models and their calibration."
+  },
+  "technical_corrections": [
+    "P0 attempt 1 aborted before writing any inference batch because the mask selector compared a NumPy array to a string. Corrected the type dispatch; frozen sample indices, models, masks and endpoints were retained.",
+    "P2 audit corrected the directory level of the listed alternate SAR datasets. The pixel hashes and frozen split were unchanged.",
+    "P2 training completed and wrote the frozen checkpoint manifest. The chained first test process ended with status 143 before emitting outcomes; retried test only against the same checksummed checkpoints."
+  ],
+  "phase2_artifact_sha256": {
+    "configs/frozen.json": "b74894833704e7bae2a918b7e3749639c56e5fd28f3bff78aeb61bf0503d7ee3",
+    "configs/frozen_at.txt": "6c1eb35926833ca73147aa8f2d63dc3bdf826292edcc5a94d4986b351ecbb816",
+    "configs/p0_analysis.sha256": "6c22977585f6730d0d5fe05f60a6f53e186abbe808e63ac16c63a7a3b50b95ce",
+    "configs/p0_pre_inference.sha256": "9e67a484e96a2f5bb439fbd177a351a41c5fd180ec204143070aa382bb368bd9",
+    "configs/p0_retry.sha256": "241f1aa37098f6ce13adc140bf51b81a9849d40d02fe69af383ad8ecf8c8e2db",
+    "configs/p1_analysis.sha256": "a1339aff1d10156af6fffe40c202c06c988f41a5d8f922c0635c3920289de147",
+    "configs/p1_pre_inference.sha256": "3d87173f4f4b5cc60f6f13557784add42b27e1e0381a8bc201c92cf0d0a3c870",
+    "configs/p2_independent.json": "1ca28b27e5f03b266676b6bee3e14db163e71050241d4607d0ed23287e101cb4",
+    "configs/p2_pre_training.sha256": "466b49eeaa84b661bef419fbe7271cbd32fd3f5a4b14fedbe7b364bb88c865e9",
+    "configs/p2_preparation.sha256": "5d30c96094ad77c4a0307cba4f25834f44269626f559cbec8f08ee77d18c383f",
+    "configs/p2_protocol.md": "9e8cd839bf21b48e70f64dcfa210ed1485409555e780b65e8dfc20d78a8332e3",
+    "experiment_plan.md": "98fa917b4dc6336d0fa3c6be33a83a82e33758141e2340c31f88d5984c6606db",
+    "figures/p0_directional_correlations.pdf": "487283185d24c21de192b0289f354c9bb43ac66c45d9cf3b617c3e37183fdddf",
+    "figures/p0_directional_examples.pdf": "ed1b77b170c890ffa831374f98e67e6987ab0a43861bb44bedb202f8f6704830",
+    "figures/p0_directional_joint.pdf": "62c8cbed4df8a8b96b057ce129a4b9674d83e9cd642841eaa5d82b54ccb98a8a",
+    "figures/p0_directional_quadrants_restoration.pdf": "d53b6d1053dfb3404595877dded9b788cbe77249a5be879ed07cbe67841c6a2c",
+    "figures/p0_oblique_wall_correlations.pdf": "d3c6caa8864f28ddae4515177c6cbbc2cca7fab0bffcc9ac82a48cd0b110deb6",
+    "figures/p0_oblique_wall_examples.pdf": "670ee0f6090c77ee4e3adc27329d0b9f4063e2f5ff49721f219a998a472c9ed2",
+    "figures/p0_oblique_wall_joint.pdf": "47ef0d4af9a3a79e3743d2d738c51801b173bfe1416620196c3818a1dff531ed",
+    "figures/p0_oblique_wall_quadrants_restoration.pdf": "b87a775e478e3bf231ff723332673014cb0bb52d6024fc85c7d062053b166ecd",
+    "figures/p1_same_weight_contrasts.pdf": "d4dc4c0b598c4d2c422bf8cba6858a7f29026be8de4fdb1f061a27a9be15d7df",
+    "figures/p2_independent_replication.pdf": "109a115e429d34d57adf210e68426647034da5f3ef735a0eff4e9582b56d37be",
+    "results/p0_batches/0000.npz": "346d1b26a3ba4d6f40552759b34df3d9558647a337aee3d6696ea72fc4e6e905",
+    "results/p0_batches/0008.npz": "a203ebb7313a4108b8fcd8e50c112e6f17d3329aad94685cac63b7804ee43629",
+    "results/p0_batches/0016.npz": "b805a09ad8d151309ef4a8467bfa40cd094dca88a828b6494d9e9f3695c21a0b",
+    "results/p0_batches/0024.npz": "4bed1a8ee137f2b305b0ff86f3ad62f9f1f5bf5e7e9c419db58ef3a51902022b",
+    "results/p0_batches/0032.npz": "5bcc2e007675150bbacd500b73bf5e1ca6f43d4353d0dc550b639051dfff2a42",
+    "results/p0_batches/0040.npz": "4b6f3b13ce009fc0afa0ea65056171f350d25fcd4f1f778f8cdf914825953323",
+    "results/p0_batches/0048.npz": "6dcd7426e40d9597334d5feb80ef6be14f240f6e4430bdba9bb7f082e85ab0a5",
+    "results/p0_batches/0056.npz": "83c00be7a98b9fb9ea228c0a5d087b04f3e1e06c6b0bb089ff7bc042c8d02d29",
+    "results/p0_batches/0064.npz": "ae85efc1534b212d72d182f441f2d336df360a6f76e814f4e02ca7ad7ad987e4",
+    "results/p0_batches/0072.npz": "ca801e156da9533acc9e9d84e836175d59771384afc775cee15894add34480f3",
+    "results/p0_batches/0080.npz": "28d47a519012786d58747670f566dbb5c330e1a1486f0c4cdc232068d609a9b1",
+    "results/p0_batches/0088.npz": "6babda51e7d8e01f2f47ffe9e75d55d2d2b2cfa86e0da55abdbbf6e1f4727d98",
+    "results/p0_batches/0096.npz": "4639cc789c936149720c8b5ea59b76f9e9fd4b0f49b5ed0d2b1760c28bc43e46",
+    "results/p0_batches/0104.npz": "5572d68d715201f1c0371dd8ad1aaa8b21e9a5bb8dd6845aacfb160ba1b30f47",
+    "results/p0_batches/0112.npz": "c783a0d782bb3226a914176bc1e025e6e46377caecc143d743cf21c58e20fca2",
+    "results/p0_batches/0120.npz": "299a1ef303932ae9cf7ffcf823026d0ca5bd9270c1c6dc397435acd63398b8f7",
+    "results/p0_batches/0128.npz": "0e27ea5c35b0ea0ef1904410c110b3eaea8ffd531cd45842742d9c177614ee1c",
+    "results/p0_batches/0136.npz": "3c7a0e931ff8f1ef6387e4754b5ca9ca7999469721510ffe3d68cbc5ae804fb9",
+    "results/p0_batches/0144.npz": "478340b9935c95c5303c28371df62d35bc551f8478c936235f3e478a77265831",
+    "results/p0_batches/0152.npz": "43d927e308d2dd950532de8b228898afb4493a24c631ffd7ada15749430b88d4",
+    "results/p0_batches/0160.npz": "7324d9c1cca2731be1bf0cf5d32034fb4878d171823670c3a64e1541b4e3fa20",
+    "results/p0_batches/0168.npz": "4944cba3e3f77ee0dfce62b0644c10a0ce55846d1ae44ea4ddf2e10d6588b550",
+    "results/p0_batches/0176.npz": "c6c4d51c13fb9d5f81ce316146e4e0e68793d35c6830dc0721892dee3509be44",
+    "results/p0_batches/0184.npz": "0ffca9c9670031edc877d2f397de01a6df9e8303a18a2a39b1f8898841661dba",
+    "results/p0_batches/0192.npz": "c533407170303a9b32bae2984d198773e9665006a7517b898ef3115bd8a94adf",
+    "results/p0_batches/0200.npz": "ed1effea929ca3b5e3cb52fea7713f26290887caaca64c63d2430ea54079cbf2",
+    "results/p0_batches/0208.npz": "cb307595bd11d637d2f7d288b79072ef97b41cad45a981ebfdf5985fe4b42a0c",
+    "results/p0_batches/0216.npz": "81a77a97bef1c5f18c13d2caba27c5d9f1711abb32d96d32efa318437677e891",
+    "results/p0_batches/0224.npz": "39729299b3dcf44c9191f7cc90e9ddeaf25ff76cc8ab747d20034fbbfa82cee2",
+    "results/p0_batches/0232.npz": "14d1c8d24d8dc7416603408c901ce30f4943019c2de8c41284fa74fda2a05043",
+    "results/p0_batches/0240.npz": "e079fec514e927bd0c0766f971a3da3d68997c8a1dd984349b70e4a0e65aa3e6",
+    "results/p0_batches/0248.npz": "0cb32e5e9bed3d122de1e08fc2c9f62a3cda0fa5ba00b289b1f46f4a8f993a3f",
+    "results/p0_batches/0256.npz": "deb23c4ba9ce65ad3502796ce362331d8494ac605c138a4c79b92079eec84177",
+    "results/p0_batches/0264.npz": "fc264a9caaf56b8650613e5ba62dca85429c0aec282d181ad021afc9da040ced",
+    "results/p0_batches/0272.npz": "c1eeaaf0e28c028a5e4f597c50238d94dc763e2b2bb9af40c3991a161d586862",
+    "results/p0_batches/0280.npz": "a005a7d14832b4d566b04edf181f544917ce8e8c8e9a867fa20f0706499cf12d",
+    "results/p0_batches/0288.npz": "fbd82e1df425a0903ea412a2e7a53f032493da06bb088a0baea3c46112071dd7",
+    "results/p0_batches/0296.npz": "678e544f00e9b35619b0c6ddfe8f323372d70a023bc9435457deba26d82461b9",
+    "results/p0_batches/0304.npz": "20076a2b0e70bee73845fce0ce862082cf853a64c7eb875fac4fbeeb6bdffcf9",
+    "results/p0_batches/0312.npz": "17e02e9ca96162d76b44e999ba81913a6e297a96d2bdf440185ffde582073b43",
+    "results/p0_batches/0320.npz": "514dda9586571bf92202cc859516afe5910fff36e2b36b2f2dbbe5f0ebebe8b7",
+    "results/p0_batches/0328.npz": "644051fb5ec0b29914615df70e84944c8b2eac6763a9d969d4f0b204db68d454",
+    "results/p0_batches/0336.npz": "70598e3a2b0c3b28ae4935feef0585ec5e17cc682c04a02512706a92e4b4ec6c",
+    "results/p0_batches/0344.npz": "83926d3ab517f940e78bbcd73cfd889f106ecbad027d9ce181616fac78b5cd25",
+    "results/p0_batches/0352.npz": "eef0b7dfdcb3dd18ffa5467938b213e461273de318ade4e8ef777a004d50e4e3",
+    "results/p0_batches/0360.npz": "b9d8f8bd3dd5acba41b7ccc71fd4303bc4bcf36ef9e9629278a3f541187a44a8",
+    "results/p0_batches/0368.npz": "9e276ca7e04da60958c3a86d0465559ea49ebb7a3d3521939af5b1bd6e5e77b5",
+    "results/p0_batches/0376.npz": "9508d5a06d57f68db1b7e47cfa7a1db81a6b04b923ea499a65be974818a381e5",
+    "results/p0_directional_cells.csv.gz": "f05b333e0155e20cde31995575f21c770961be54374126f477360431b9423efe",
+    "results/p0_input_audit.json": "e4c822f5a6412b36a55c7751dbb2e9190d0ef569063447c30ed3a271d5a41b87",
+    "results/p0_interpretation_diagnostics.json": "60727c52bb0445c5d0a34b473951c2a38d8a8ee5c4498fcca434f5eba3abb1ba",
+    "results/p0_oblique_wall_cells.csv.gz": "d8f4a3387e964566dc36352154c934eaaed458f2e24825deb31c87fa9abf0e5d",
+    "results/p0_quadrants.csv": "bf65f52fa08cfc0af372a075b107bcd889f5c1b1980dc51d11c17940ad202176",
+    "results/p0_samples.json": "b3ca5a27945325f48d8ac77e697f8fa9adff67f29a451991a254e15d91d74325",
+    "results/p0_summary.json": "fb8908d286ebdaa68ff2eed858fe865e62f90aac11c693b83a94f9f789b15839",
+    "results/p1_batches/factory_00000.npz": "a9741196233691a985c1b1b03c5257cd0e51dfbfce4520b742f1ce05d10346a3",
+    "results/p1_batches/factory_01024.npz": "7ab6d44b97505632ec075bf3668ac08d6768fd5d7fb9cc12b2ec2979158d10d2",
+    "results/p1_batches/factory_02048.npz": "495211762a33d3799f8024a435ec535c6321c1c4aafa9a2ceb1571fc2ba7bf4b",
+    "results/p1_batches/factory_03072.npz": "7f7bbd9d65170e0c39128fb9f0b630a45dd3aaa64dff2a8a834d892822b95d94",
+    "results/p1_batches/factory_04096.npz": "dadce79228b0f81375c648282b189e02f7125c0cffb94eb9525dd1a5e568571b",
+    "results/p1_batches/factory_05120.npz": "8402ce11bd3d55e21d852ee9406cc2ec07f20293eafc1d2ff95af79707112b5c",
+    "results/p1_batches/factory_06144.npz": "073ba6399350ec4646469423e11ad225880ddf81e41bdc78b52d8cfb00d6b9d5",
+    "results/p1_batches/factory_07168.npz": "90315854b8857eee68de533f0081b5cf9e1633a16220fe77d56ed517b704041d",
+    "results/p1_batches/factory_08192.npz": "97a1d3b0a59bc9db9f0f3d45076b8eaf855023f4a7ffd28c48abb87a649f4258",
+    "results/p1_batches/factory_09216.npz": "b54710362955f89ee11a1505c59bc00e433347ec9addbe306026e58327de0339",
+    "results/p1_batches/factory_10240.npz": "f5eaf7a546a13616f467779df891aea473aae052a8813df46a8e62ee8991b85f",
+    "results/p1_batches/factory_11264.npz": "853e4fb468feaed306efbe1ed3e25e1393e1b0a68b227d50394bb45d1d596bf3",
+    "results/p1_batches/factory_12288.npz": "74333016c8fbabb69fb3d13219f49612f6da8dfcb643039d4c11f8ac7ebdbc5c",
+    "results/p1_batches/factory_13312.npz": "d2e9458acef1cfe890f7363762bd700b1b526c15a45d957f4ec72f38b31b90eb",
+    "results/p1_batches/factory_14336.npz": "9078b8ca4519dab95a7d0e740df2a5f2053e264f7a0b9a4515bb1a5d36c008dc",
+    "results/p1_batches/factory_15360.npz": "83f720113ca0f16b7ae55d5e376b1e8be55e6e2ce27b8562211a3fe956e08266",
+    "results/p1_batches/factory_16384.npz": "1736c71f4c550612e0be497b58322a49b0788065604ad5243332887784cea44b",
+    "results/p1_batches/factory_17408.npz": "7e121183c94ed262b5bf90442fb8325d8e7be81ba1a45de0b04d6fdb7636f224",
+    "results/p1_batches/factory_18432.npz": "a1e465f943781421ed06a96c5b11312b309d7f76e3782bde0b5a9bb04fbfeafe",
+    "results/p1_batches/factory_19456.npz": "41e2efa18c20c6fd24c37e6e42b6804e9c23ada4767c8ac5dddc934e56e6ad0a",
+    "results/p1_batches/factory_20480.npz": "791d4f5f256f84b17fd0b466cb702c9c5b9d164163d8f7fbbb02b671b964d559",
+    "results/p1_batches/factory_21504.npz": "10e65eae8010f6d8b111b6ca1b400ff47f42cbd557d25e4ebb7b18f7befa7c6d",
+    "results/p1_batches/factory_22528.npz": "50ba2f7063689f5ec3689f0726a3662e28c9fe5a5611e248cf251072f729732f",
+    "results/p1_batches/factory_23552.npz": "678a6e28cac5f817123d950f65fad6e205878f6217f7d34d886d722c72cb9a53",
+    "results/p1_batches/factory_24576.npz": "2bd38d35e08e2f9deeb17044d7cfeed799ec24771797e0236a36ab4c2a2a9436",
+    "results/p1_batches/factory_25600.npz": "7c18c2e994dcd6ede76ca49e81ed53cee16d1f2394fd9c3770a58c9f896e5647",
+    "results/p1_batches/factory_26624.npz": "1d6d25f1224a07f483a9e952f9f9805bb319affebe287ec39d91cb41d47752db",
+    "results/p1_batches/factory_27648.npz": "d33b09fb53b0ff725603cc0d651e72efaf088e89de1d6c6fab8cfd87d1cb59d4",
+    "results/p1_batches/factory_28672.npz": "32c22dcbd7675cb4eec2ab1f488383862140ddfab5390593d2aa8408d8f41120",
+    "results/p1_batches/factory_29696.npz": "89ed7ad9d52f52d5f319f7d08e17ef580333a99ba9e3eaafe69ac40668d7af77",
+    "results/p1_batches/factory_30720.npz": "e34913987d6fe58f569baeb8725e04c0a1d5e1ce86f07721e38431f0cdeab509",
+    "results/p1_batches/factory_31744.npz": "f653f29c64c29399d8f06205367a7deba7b5f8c01876b09457a7998a32d5eead",
+    "results/p1_batches/urban_00000.npz": "d3c0e8004c92e5ac6c012325328f6212428b53c46ce75cade04082146bf8c90a",
+    "results/p1_batches/urban_01024.npz": "42b69ef8e0dea196287c204a0cffa46af9dda4d1f039a27ba173ac3793120244",
+    "results/p1_batches/urban_02048.npz": "25154f6a783e57e41de2931e1cb5a1982ffe3854d924d2bfa056436f1235a093",
+    "results/p1_batches/urban_03072.npz": "6c9acd5a292205323aa77b2c99bb6a94611622f7f0d08567355c79158df5e62c",
+    "results/p1_batches/urban_04096.npz": "8b44ea236bfe34140b307dbc5839342a4fae082cb0e137990733dea043401637",
+    "results/p1_batches/urban_05120.npz": "dfd67045c4c627481209ec47ea3e918bd2f4ee708ee6fad0228541b2f27e8cd7",
+    "results/p1_batches/urban_06144.npz": "ff281fee4471f35c4adf118227722797b2108d13ecd1978456549f7db37ce4aa",
+    "results/p1_batches/urban_07168.npz": "0e27bd937ce166ea2fc7c458eb0e446b4db73f1c5d0fbba40d0a3636e8a00382",
+    "results/p1_batches/urban_08192.npz": "ef5074d75afe45d55b6067405fd9b770d214072574ee58c548040fc51ebd0866",
+    "results/p1_batches/urban_09216.npz": "213150cb614b31777a3a94595164f66926577d57a415ca23c1eb0ef15021674a",
+    "results/p1_batches/urban_10240.npz": "c768137bb71ad25b9ca5f758ed8ce96da0d95821c69e36e337b8aec58216fe6f",
+    "results/p1_batches/urban_11264.npz": "da7e703e690d0ce49f25964fb9bf3e52354accb7247ae5aa3466d9b48c43dcda",
+    "results/p1_batches/urban_12288.npz": "b2726f75db8b039610eabf74dfc75acd5922182ef73c078846623b5ee424b9db",
+    "results/p1_batches/urban_13312.npz": "de3f42d8079ac93b0c4feb2dde1a4edede453cf2db42ddb4821bdb4679fcf366",
+    "results/p1_batches/urban_14336.npz": "7350e8e6a12d302f3669625e818d1350e1ee0f0b1eabfb8d92f2eba253ccd2ce",
+    "results/p1_batches/urban_15360.npz": "9a9c021b22990e9c0f1aa49a886da6d1ac1bf4916bed5b0b689d304d2f76303b",
+    "results/p1_batches/urban_16384.npz": "d06a97477bb9bc7189974f056d6f77b580e97db5a170c4ab38d232006f872f92",
+    "results/p1_batches/urban_17408.npz": "1e6996255f7ae9418e4455c4343e3955f78c9b6fb3959f7a069c52c9a4f98e75",
+    "results/p1_batches/urban_18432.npz": "82c1dae8e9d15cb9721c0dfeabcd595052d82d959772e057c666251f28374b04",
+    "results/p1_batches/urban_19456.npz": "5299be0e8cb7917d87575e9dbe252e5d6782961057093b2b09c39cec3d355e00",
+    "results/p1_batches/urban_20480.npz": "962ea62006a86ad39c603882607d13cc21954ed3573b3bc88375c52be1cde3a6",
+    "results/p1_batches/urban_21504.npz": "2996a26aadd85485dd4dec125a50a1718c86c160dedc14e0da3edf5b3da17b96",
+    "results/p1_batches/urban_22528.npz": "78dd9d5356dc243a54d5a8b3de370568d72f5b297d036ef9eb95731f1c500c2a",
+    "results/p1_batches/urban_23552.npz": "c36f29c6e8b6e45c397a79eb4e0345834e15a3e8a23ded7cefef26dcc91fb3ec",
+    "results/p1_batches/urban_24576.npz": "54c1958dbef9a63555b1f4da61a210c63eb3a3afdc1c9426f949877ac6ecec82",
+    "results/p1_batches/urban_25600.npz": "3399c69a204d12b72593c67b52ae74ad44620fa5af7433bd44211e3e157c6691",
+    "results/p1_batches/urban_26624.npz": "2f77ea39080ac747b166d1f932944a2ad50524d062a2363573d21387fb40d7b5",
+    "results/p1_batches/urban_27648.npz": "79eaa2f837523bca4eb757d8b986b601b47c98c100afc0a938492a7d7c293033",
+    "results/p1_batches/urban_28672.npz": "432643ee7a01738a9c757990fe4d6fc337c89362cb5d09c6b00b08dac918e83c",
+    "results/p1_batches/urban_29696.npz": "c22ffceb43b2fa2a08fbd905e06afa14157d02c95e173eb201238455e20607d2",
+    "results/p1_batches/urban_30720.npz": "9345729ec96bcc1e341d7c1d2a13333631b66cb76c6fbca6dad755cdeb8ba814",
+    "results/p1_batches/urban_31744.npz": "f487f1d6b19dda38ba0092692e1732562fe1cd77289dc70fdcfe0b650e146793",
+    "results/p1_batches/urban_32768.npz": "54d793027c51a75c6e4d8c1bb84017537321b6f3c24970a81049ef3b414c746e",
+    "results/p1_batches/urban_33792.npz": "35b04f99a3caeb4d060a953d692939a6d3090873658e8f11819ae33cee2e6d6e",
+    "results/p1_batches/urban_34816.npz": "19dde956ba05aa21fcf08ef34eeb61e310c5d2361bfcd311983b2badaa8d2541",
+    "results/p1_batches/urban_35840.npz": "6e5b026e317ff2bb2137e5d0437f78adab1062bd07a63ef8f764fc35e58b02f8",
+    "results/p1_batches/urban_36864.npz": "585b02f0cf3c5b5ab3586813469a6e2113657447751d251909b3b524bdce7402",
+    "results/p1_batches/urban_37888.npz": "68387ce5071ef831cdafe9273612a55f13752b5a2804b4045da3c62c82a54163",
+    "results/p1_batches/urban_38912.npz": "78e0ea567a627dfb1c6be4d350fd1eb79e2cf0218370332b45fe60dc973192ae",
+    "results/p1_batches/urban_39936.npz": "8dd5a55b01a1cc6c5a86dd7537e0aa1b6fb57fe0ab8c6424716e93e583cbf1c0",
+    "results/p1_batches/urban_40960.npz": "198eab8da5fb23a01d6ea3755168e36b25928912d73a072431ab88495a804ac0",
+    "results/p1_batches/woodland_00000.npz": "51693f1e617aeadd285c9e56823484673f19b807bd2762ac73cf45aa791d7b5b",
+    "results/p1_batches/woodland_01024.npz": "e3d3e5de51c8238478fc78b7f1341ad2d8f9cc256f144d7547c27fb9816b348c",
+    "results/p1_batches/woodland_02048.npz": "a639ed4b0d8fbf93a70bf03d0f72fb17ce759e35bf3a8a0da072657101aa72b3",
+    "results/p1_batches/woodland_03072.npz": "00bd2c188039539f544f02004b83cffb7cf6fcaa10b04e2b7027febe7075d610",
+    "results/p1_input_audit.json": "77ba8bc24ee30d776cd7082daa34e2bc65d3cb6a16a289c2dc630d605ebe2ae8",
+    "results/p1_predictions.csv.gz": "dd3c6ae72b77d7c122018e819a4759938c370bea838ef04d7914ab61131e4b6a",
+    "results/p1_source_templates.npz": "bd68b308ab4305ee1e230918525a43d4ef389880f7926c6028180f19bffcca4a",
+    "results/p1_summary.json": "b73ced158637daca35ebf30b4dea2803df7209b0c763080953003306108f513e",
+    "results/p1_top1_margin_contrasts.csv": "917076c6ff85c65f8973843b21bed703c0e78e462dfb7152373e49e58a240c07",
+    "results/p2/backbone.pt": "9e554e4d1f6cc3014f500405ce8afb16034efd03db1cf54d7fdb460f32210248",
+    "results/p2/ea.pt": "6696b1022a7562bb8f9cb23c55d427bdd85e7d89490c747eb20a5cf88b467d25",
+    "results/p2/ea_normalization.npz": "2d1010b4b1272cdeaee4feed375f5ec6affe945570b00bfc57e641ccef141bcc",
+    "results/p2/freeze.json": "f347af81e6657cc99640cf3dba57762d17a4b9094fbd484b9c7d0a079af20b8b",
+    "results/p2/lineage_audit.json": "fa9f33061a4b781fede9879a2aed575d07fb8fe4a5ce30d9caccdcb2d6e88dd1",
+    "results/p2/split.json": "4e6bb4b6c3b26d2c694c964a796fb1b71b9b9ab514b1d7177429a9170c3454bd",
+    "results/p2/summary.json": "c8bf2ef638422df0f05fc7cb25d3b028a07233a15d808d69a6a6fc99b6084ca8",
+    "results/p2/test_outputs.npz": "78f36433fedc04d6cf45b1e189ab8bb3e6b31ea20e4c0267815fd7f60a3b2b87",
+    "scripts/common.py": "90e0fd54ae79a3702719ee801c17f880e09ffeeb582e4d932edd2c5fb230c766",
+    "scripts/finalize_audit.py": "ea60234bd328a954f7d20ef6978c1a230eb960c5eaa0a89e86e55f7ad35d089f",
+    "scripts/p0_analyze.py": "7868e5de03d612cf3fc680771eeacee0d576d3cb758b9bf2f753135a5dc729a0",
+    "scripts/p0_diagnostics.py": "cfd0f862b969214f3f5ab30337af5f1ab74cc83029fd68f13e7d6b63f9eea3be",
+    "scripts/p0_infer.py": "8883be59dc75473a8f2c9d38f7de51c8ab25a776b526bbd6eef6dcf0637e2a04",
+    "scripts/p1_analyze.py": "cdeb3819314d48f925032f7496b35a72bb33200d4704faefe7446ef88d0ce13d",
+    "scripts/p1_infer.py": "89455731e168538be9ad620eaddebd7fda570d2a5431cf974e70dd9d0d86d04c",
+    "scripts/p2_prepare.py": "05ca8c0e0b470cc7f596a33c899213f52bf5a216e63b116946f18e5ecf83a0cd",
+    "scripts/p2_run.py": "1ec2d66ffe79fc527fdb0c50dda5b114b909b113c330d922ac49230e905ea2d3"
+  }
+}

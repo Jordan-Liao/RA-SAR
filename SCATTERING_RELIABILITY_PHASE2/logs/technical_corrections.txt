@@ -1,0 +1,3 @@
+P0 attempt 1 aborted before writing any inference batch because the mask selector compared a NumPy array to a string. Corrected the type dispatch; frozen sample indices, models, masks and endpoints were retained.
+P2 audit corrected the directory level of the listed alternate SAR datasets. The pixel hashes and frozen split were unchanged.
+P2 training completed and wrote the frozen checkpoint manifest. The chained first test process ended with status 143 before emitting outcomes; retried test only against the same checksummed checkpoints.

@@ -1,0 +1,86 @@
+
+============================================================================
+MASTER SPLIT: Scanning Source XMLs & Building Disjoint Partition
+============================================================================
+Total 1-to-1 matched HH pairs: 4896 across 192 acquisitions
+  master_train: 112 acqs {'bare_soil': 56, 'sandstone': 56}
+  master_val  : 32 acqs {'sandstone': 16, 'bare_soil': 16}
+  master_test : 48 acqs {'sandstone': 24, 'bare_soil': 24}
+Frozen source template computed from 4896 images
+P1 factory 1024/31843 | 10.2s
+P1 factory 2048/31843 | 18.7s
+P1 factory 3072/31843 | 26.7s
+P1 factory 4096/31843 | 34.5s
+P1 factory 5120/31843 | 43.0s
+P1 factory 6144/31843 | 50.9s
+P1 factory 7168/31843 | 58.8s
+P1 factory 8192/31843 | 66.2s
+P1 factory 9216/31843 | 73.7s
+P1 factory 10240/31843 | 81.2s
+P1 factory 11264/31843 | 89.2s
+P1 factory 12288/31843 | 96.6s
+P1 factory 13312/31843 | 104.2s
+P1 factory 14336/31843 | 114.4s
+P1 factory 15360/31843 | 122.1s
+P1 factory 16384/31843 | 129.7s
+P1 factory 17408/31843 | 137.1s
+P1 factory 18432/31843 | 144.6s
+P1 factory 19456/31843 | 152.4s
+P1 factory 20480/31843 | 160.0s
+P1 factory 21504/31843 | 167.8s
+P1 factory 22528/31843 | 175.3s
+P1 factory 23552/31843 | 182.9s
+P1 factory 24576/31843 | 190.4s
+P1 factory 25600/31843 | 197.9s
+P1 factory 26624/31843 | 205.8s
+P1 factory 27648/31843 | 213.0s
+P1 factory 28672/31843 | 220.7s
+P1 factory 29696/31843 | 228.4s
+P1 factory 30720/31843 | 235.8s
+P1 factory 31744/31843 | 243.3s
+P1 factory 31843/31843 | 244.2s
+P1 urban 1024/41901 | 253.9s
+P1 urban 2048/41901 | 261.5s
+P1 urban 3072/41901 | 269.0s
+P1 urban 4096/41901 | 276.5s
+P1 urban 5120/41901 | 284.2s
+P1 urban 6144/41901 | 291.7s
+P1 urban 7168/41901 | 299.5s
+P1 urban 8192/41901 | 307.3s
+P1 urban 9216/41901 | 314.8s
+P1 urban 10240/41901 | 322.7s
+P1 urban 11264/41901 | 330.3s
+P1 urban 12288/41901 | 339.7s
+P1 urban 13312/41901 | 348.5s
+P1 urban 14336/41901 | 357.8s
+P1 urban 15360/41901 | 367.4s
+P1 urban 16384/41901 | 376.6s
+P1 urban 17408/41901 | 383.3s
+P1 urban 18432/41901 | 392.0s
+P1 urban 19456/41901 | 398.6s
+P1 urban 20480/41901 | 406.1s
+P1 urban 21504/41901 | 413.6s
+P1 urban 22528/41901 | 421.5s
+P1 urban 23552/41901 | 429.2s
+P1 urban 24576/41901 | 437.0s
+P1 urban 25600/41901 | 444.5s
+P1 urban 26624/41901 | 452.0s
+P1 urban 27648/41901 | 459.7s
+P1 urban 28672/41901 | 467.5s
+P1 urban 29696/41901 | 475.0s
+P1 urban 30720/41901 | 482.6s
+P1 urban 31744/41901 | 490.4s
+P1 urban 32768/41901 | 497.9s
+P1 urban 33792/41901 | 505.4s
+P1 urban 34816/41901 | 512.9s
+P1 urban 35840/41901 | 520.7s
+P1 urban 36864/41901 | 528.2s
+P1 urban 37888/41901 | 535.8s
+P1 urban 38912/41901 | 543.3s
+P1 urban 39936/41901 | 550.9s
+P1 urban 40960/41901 | 558.5s
+P1 urban 41901/41901 | 565.8s
+P1 woodland 1024/4047 | 573.4s
+P1 woodland 2048/4047 | 581.0s
+P1 woodland 3072/4047 | 588.6s
+P1 woodland 4047/4047 | 596.2s

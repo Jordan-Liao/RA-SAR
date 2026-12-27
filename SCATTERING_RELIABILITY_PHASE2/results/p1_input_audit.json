@@ -1,0 +1,55 @@
+{
+  "scene_sizes": {
+    "factory": 31843,
+    "urban": 41901,
+    "woodland": 4047
+  },
+  "r4_checkpoint_sha256": "9184a3a37a91b06e87f1111243c822be647a4e07a79756f93363bfb640842f53",
+  "local_checkpoint": "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage5_full_3stage_hmt_20261128/seed20261128_L3_PairInv_CDAN.pt",
+  "local_checkpoint_sha256": "b62d3f20a423a29c43ac9bfa3cf2da78c00c303a49dc563172694ffb79654070",
+  "m1_sha256": {
+    "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/M1_MLP_v2/Ea.pt": "ce508b1ebe5d4ce9b5f0fb73f6e20e6e993a222d173c8dda144ebedb1f89164a",
+    "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/M1_MLP_v2/Ed_fix4.pt": "560f2234410bb4f0631ee5b637eb391e98d26414d7b4a8ee14be3f0c5af771b7",
+    "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/M1_MLP_v2/Ed_rand.pt": "a8957498a2f5b992ef67b33d91c48b88c17b492d161423fe5ffadcabd685cd54",
+    "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/M1_MLP_v2/feature_scalers.npz": "ec491e9147ee0b8f21a582e83dba735a741d7744b20bcc61b2ccae4d45a1dbc1",
+    "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/M1_MLP_v2/frozen_heads.json": "19e6acc5d28ad00720ce1a6e752c5e3093c9a891d9c743fcf243f6d907c3fc9d",
+    "/myfile/projects/clsipc_frozen_20261226_123351/代码/stage2_atr/stage2e_cloudhead_v2_20261127/M1_MLP_v2/LG.pt": "ab2939e62c3eee68a47013d5feae0fa76c330a3171023f86ce8dc1839c729d6b"
+  },
+  "manifest_sha256": [
+    "9919d07a74c889647e771eabdf7711cc00d5852e6cdd6e5d7b9aa1adacfde9b6",
+    "09e589a42c270ed81a613c536d0f85a561e62ea56f27b1077c957c4c8e91e8e4"
+  ],
+  "calibration": {
+    "T_g": 0.4775,
+    "T_l": 1.0511,
+    "T_l_ens_meanlogits": 0.9709,
+    "CalStatic_BestA": {
+      "a0": 0.8,
+      "val_b": 0.63588
+    },
+    "Locked_Gate": {
+      "a0": 1.0,
+      "br": 0.0,
+      "bu": 1.5,
+      "val_b": 0.63715,
+      "val_a": 0.93975
+    },
+    "CalStatic_SameA": {
+      "a0": 1.0,
+      "br": 0.0,
+      "bu": 0.0,
+      "val_b": 0.63445
+    },
+    "Explicit_Probe_Br1_SameABu": {
+      "a0": 1.0,
+      "br": 1.0,
+      "bu": 1.5,
+      "val_b": 0.63685,
+      "val_a": 0.93852
+    }
+  },
+  "source_mean": 0.03272127591673387,
+  "global_constant_identity": "G2 and G3 have zero spatial effect after interior-weighted centering. Grouped logits use exact zero.",
+  "local_constant_identity": "L2 is analytically and numerically equivalent to L0 after within-crop centering.",
+  "scope": "Previously evaluated benchmark; target labels consumed only as archived evaluation metadata."
+}

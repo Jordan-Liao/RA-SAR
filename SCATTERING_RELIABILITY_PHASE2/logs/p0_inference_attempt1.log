@@ -1,0 +1,24 @@
+mkdir -p failed for path /root/.config/matplotlib: [Errno 13] Permission denied: '/root/.config/matplotlib'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-smd7l72c because there was an issue with the default path (/root/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+============================================================================
+MASTER SPLIT: Scanning Source XMLs & Building Disjoint Partition
+============================================================================
+Total 1-to-1 matched HH pairs: 4896 across 192 acquisitions
+  master_train: 112 acqs {'bare_soil': 56, 'sandstone': 56}
+  master_val  : 32 acqs {'sandstone': 16, 'bare_soil': 16}
+  master_test : 48 acqs {'sandstone': 24, 'bare_soil': 24}
+Starting 384 chips, 48 groups, two masks, two restorations
+Traceback (most recent call last):
+  File "/myfile/mycode/eoc_saratrx/SCATTERING_RELIABILITY_PHASE2/scripts/p0_infer.py", line 150, in <module>
+    main()
+  File "/myfile/mycode/eoc_saratrx/SCATTERING_RELIABILITY_PHASE2/scripts/p0_infer.py", line 135, in main
+    occluded = np.stack([model.cells(variants(x, replacement), batch)[:, 0].reshape(n, NCELLS, -1)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/myfile/mycode/eoc_saratrx/SCATTERING_RELIABILITY_PHASE2/scripts/p0_infer.py", line 135, in <listcomp>
+    occluded = np.stack([model.cells(variants(x, replacement), batch)[:, 0].reshape(n, NCELLS, -1)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/myfile/mycode/eoc_saratrx/SCATTERING_RELIABILITY_PHASE2/scripts/p0_infer.py", line 64, in variants
+    if replacement == "cell_mean":
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()

@@ -1,0 +1,57 @@
+{
+  "clean_comparison_to_phase1": {
+    "argmax_agreement": 1.0,
+    "mean_abs_logit_diff": 0.0,
+    "max_abs_logit_diff": 0.0
+  },
+  "directional": {
+    "spatial_validation_view_count": 256,
+    "type_I_positive_with_attention_reduced": {
+      "mean": 0.6486516924171016,
+      "lo": 0.6231934663123616,
+      "hi": 0.6712336303305675,
+      "n": 383,
+      "groups": 48
+    },
+    "positive_matched_backend_restoration": {
+      "mean": 0.4356696329656058,
+      "lo": 0.41229098920316204,
+      "hi": 0.4613270082935123,
+      "n": 383,
+      "groups": 48
+    },
+    "attention_and_gain_reduced_given_positive_matched_gain": {
+      "mean": 0.40532970492320086,
+      "lo": 0.37609055461759944,
+      "hi": 0.43488824366040985,
+      "n": 369,
+      "groups": 48
+    },
+    "note": "Conditional descriptive overlap. Lower relative attention or restoration gain does not establish loss of correct classification."
+  },
+  "oblique_wall": {
+    "spatial_validation_view_count": 256,
+    "type_I_positive_with_attention_reduced": {
+      "mean": 0.7573953785730644,
+      "lo": 0.7279933007267065,
+      "hi": 0.7846583779799882,
+      "n": 363,
+      "groups": 48
+    },
+    "positive_matched_backend_restoration": {
+      "mean": 0.46296007711296966,
+      "lo": 0.4282398695074679,
+      "hi": 0.49703192028973275,
+      "n": 363,
+      "groups": 48
+    },
+    "attention_and_gain_reduced_given_positive_matched_gain": {
+      "mean": 0.4666132234822331,
+      "lo": 0.41479850847608596,
+      "hi": 0.5169533528388243,
+      "n": 313,
+      "groups": 48
+    },
+    "note": "Conditional descriptive overlap. Lower relative attention or restoration gain does not establish loss of correct classification."
+  }
+}

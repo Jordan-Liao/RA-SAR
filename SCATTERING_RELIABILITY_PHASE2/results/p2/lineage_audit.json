@@ -1,0 +1,169 @@
+{
+  "source_inventory_metadata": "/myfile/projects/r4_decomp_3arm_20261225/p0/split.csv",
+  "source_inventory_sha256": "1eab5e96ccdda267be668886333233f88a4cfd08d9dad1ef4eb6b5d48def6264",
+  "historical_b2_training_all_source": true,
+  "b2_historical_split_config": "/myfile/mycode/eoc_saratrx/CL-SIPC/代码/历史骨干/B2_split_config.json",
+  "phase1_clean_images_present_in_b2_training_inventory": 4896,
+  "phase1_source_acquisitions": 48,
+  "historical_m1_split": {
+    "master_train": 112,
+    "master_calibration": 32,
+    "master_test": 48,
+    "fit": "master_train; scaler fits",
+    "checkpoint_temperature": "master_val"
+  },
+  "historical_global_and_gate_calibration": "Stage 7 source pre-target freeze and amendment. Source-derived; old EOC benchmark repeatedly evaluated.",
+  "pretraining": {
+    "checkpoint": "186K_notest/checkpoint-600.pth",
+    "sample_level_manifest_verified": false,
+    "evidence_limit": "The directory name cannot establish membership of particular source acquisitions."
+  },
+  "alternative_checkpoint_candidates": {
+    "r4_decomp": {
+      "protocol": "/myfile/projects/r4_decomp_3arm_20261225/p0/protocol.yaml",
+      "known_group_split": "160 train / 32 repeatedly used validation",
+      "pretraining": "same 186K_notest lineage; no verified third set"
+    },
+    "saratrx_decomp_16k": {
+      "freeze": "/myfile/projects/saratrx_decomp_16k_20261225/results/pre_target_freeze_manifest.json",
+      "known_group_split": "validation used for best-model selection",
+      "used_EOC_benchmark": true
+    }
+  },
+  "other_atrnet_variants": {
+    "EOC_azimuth/train": {
+      "files": 18636,
+      "exact_class_and_basename_matches_to_scene_train": 4576,
+      "lineage_verified_independent": false
+    },
+    "EOC_azimuth/test": {
+      "files": 78739,
+      "exact_class_and_basename_matches_to_scene_train": 15008,
+      "lineage_verified_independent": false
+    },
+    "EOC_band/train": {
+      "files": 27711,
+      "exact_class_and_basename_matches_to_scene_train": 9792,
+      "lineage_verified_independent": false
+    },
+    "EOC_band/test": {
+      "files": 27763,
+      "exact_class_and_basename_matches_to_scene_train": 9792,
+      "lineage_verified_independent": false
+    },
+    "EOC_depression/train": {
+      "files": 22520,
+      "exact_class_and_basename_matches_to_scene_train": 4896,
+      "lineage_verified_independent": false
+    },
+    "EOC_depression/test": {
+      "files": 74855,
+      "exact_class_and_basename_matches_to_scene_train": 14688,
+      "lineage_verified_independent": false
+    },
+    "EOC_pol/train": {
+      "files": 24361,
+      "exact_class_and_basename_matches_to_scene_train": 4896,
+      "lineage_verified_independent": false
+    },
+    "EOC_pol/test": {
+      "files": 73014,
+      "exact_class_and_basename_matches_to_scene_train": 14688,
+      "lineage_verified_independent": false
+    },
+    "SOC_40classes/train": {
+      "files": 68091,
+      "exact_class_and_basename_matches_to_scene_train": 13747,
+      "lineage_verified_independent": false
+    },
+    "SOC_40classes/test": {
+      "files": 29284,
+      "exact_class_and_basename_matches_to_scene_train": 5837,
+      "lineage_verified_independent": false
+    },
+    "SOC_50classes/train": {
+      "files": 18071,
+      "exact_class_and_basename_matches_to_scene_train": 2819,
+      "lineage_verified_independent": false
+    },
+    "SOC_50classes/test": {
+      "files": 17603,
+      "exact_class_and_basename_matches_to_scene_train": 2806,
+      "lineage_verified_independent": false
+    }
+  },
+  "other_sar_datasets": {
+    "paths": [
+      "/myfile/dataset/ATRNet-STAR",
+      "/myfile/dataset/COMPLEX_PROB_BODY_P0S_20261110",
+      "/myfile/dataset/DIOR",
+      "/myfile/dataset/HRSID_JPG",
+      "/myfile/dataset/HRSID_interference",
+      "/myfile/dataset/NEW_WORK",
+      "/myfile/dataset/RSAR",
+      "/myfile/dataset/SAMPLE_dataset_public-master",
+      "/myfile/dataset/SARCLIP",
+      "/myfile/dataset/SIMDATA_ship",
+      "/myfile/dataset/SIMDATA_ship_interference",
+      "/myfile/dataset/__MACOSX",
+      "/myfile/dataset/aircraft1point0",
+      "/myfile/dataset/hrsid",
+      "/myfile/dataset/srsdd",
+      "/myfile/dataset/srsdd_interference"
+    ],
+    "assessed": "Other ship/aircraft and MSTAR datasets have distinct class protocols; no matching independent 40-class paired set was established."
+  },
+  "archive_phase1_scope": "source-only new inference; real-target archived audit",
+  "independent_historical_checkpoint_found": false,
+  "new_independent_split": {
+    "slot_rotation": 11,
+    "parts": {
+      "test": {
+        "chips": 3264,
+        "groups": 32,
+        "classes": 40,
+        "azimuth_slots": [
+          0,
+          11
+        ]
+      },
+      "calibration": {
+        "chips": 3264,
+        "groups": 32,
+        "classes": 40,
+        "azimuth_slots": [
+          2,
+          3
+        ]
+      },
+      "train": {
+        "chips": 8160,
+        "groups": 80,
+        "classes": 40,
+        "azimuth_slots": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "embargo": {
+        "chips": 4896,
+        "groups": 48,
+        "classes": 40,
+        "azimuth_slots": [
+          1,
+          4,
+          10
+        ]
+      }
+    },
+    "full_decoded_pixel_digests": 19584,
+    "cross_partition_duplicate_pixels": 0,
+    "group_intersections": 0,
+    "all_polarizations_grouped": true,
+    "donors_in_new_pairs": false,
+    "group_separation": "Three 30-degree embargo slots separate the used partitions"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "model_sha256": {
+    "backbone.pt": "9e554e4d1f6cc3014f500405ce8afb16034efd03db1cf54d7fdb460f32210248",
+    "ea.pt": "6696b1022a7562bb8f9cb23c55d427bdd85e7d89490c747eb20a5cf88b467d25",
+    "ea_normalization.npz": "2d1010b4b1272cdeaee4feed375f5ec6affe945570b00bfc57e641ccef141bcc"
+  },
+  "config_sha256": "1ca28b27e5f03b266676b6bee3e14db163e71050241d4607d0ed23287e101cb4",
+  "split_sha256": "4e6bb4b6c3b26d2c694c964a796fb1b71b9b9ab514b1d7177429a9170c3454bd",
+  "code_sha256": "1ec2d66ffe79fc527fdb0c50dda5b114b909b113c330d922ac49230e905ea2d3",
+  "calibration_top1": {
+    "clean": 0.20741421568627452,
+    "wall": 0.1724877450980392
+  },
+  "calibration_risk_cross_entropy": 0.6830291748046875,
+  "train_chips": 8160,
+  "calibration_chips": 3264,
+  "test_chips_used_in_training_or_calibration": 0,
+  "pretraining": "random initialization for both models",
+  "synthesis": "No donor, no AGC and no shift; only source amplitude pixels."
+}
