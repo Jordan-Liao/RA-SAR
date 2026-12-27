@@ -1,0 +1,20 @@
+{
+  "seed": 20261227,
+  "split_seed": 20261127,
+  "frozen_run": "/myfile/projects/clsipc_frozen_20261226_123351",
+  "historical_fixed_core": "/myfile/projects/clsipc_fixedcore_41J943/full",
+  "panels": {"directional": ["panel_b_hard_dir", 333000], "oblique_wall": ["panel_c_unseen", 335000]},
+  "batch_chunk": 384,
+  "bootstrap_draws": 2000,
+  "bbox_high_overlap": 0.9,
+  "bbox_low_overlap": 0.1,
+  "high_reversal": 0.25,
+  "low_reversal": 0.1,
+  "bins": [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+  "shared_lut": {"exponent": 1.0, "gain": 0.6, "offset": 0.0, "round": "nearest_even"},
+  "last_k": 7,
+  "feature_block": 29,
+  "feature_reference": "area weighted token cosine and area weighted relative L2 drift, paired before area reduction",
+  "controls": ["perturbed_gray_mean", "perturbed_gray_std", "cell_x", "cell_y", "distance_to_image_center"],
+  "partial_ridge": 1e-8
+}

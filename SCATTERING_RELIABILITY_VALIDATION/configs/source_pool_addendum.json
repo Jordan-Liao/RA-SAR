@@ -1,0 +1,7 @@
+{
+  "design": "Source-only inference ablation as counterpart to the confounded target L1 comparison",
+  "fixed": ["original checkpoint", "same clean and fixed-core-wall inputs", "same real-risk crop", "global logits", "frozen temperatures", "CertGate parameters"],
+  "changed": "Set both local risk channels to zero after choosing the crop. Hold the crop and global branch fixed.",
+  "endpoints": ["local Top-1", "fused Top-1", "local true-versus-best-wrong logit margin", "fused true-versus-best-wrong logit margin"],
+  "statistics": "Acquisition-group paired bootstrap on risk-on minus risk-off; report clean, wall, and interaction. No selection from target results."
+}
