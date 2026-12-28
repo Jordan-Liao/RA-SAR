@@ -21,6 +21,12 @@ the fixed low- and high-backscatter donor bank.
 - [Server reproduction guide](REPRODUCE.md), [environment](environment.json),
   and [published-file checksums](SHA256SUMS)
 
+## S150 single-channel ablation
+
+The [S150 supplement](s150_gray/) compares raw amplitude with the original
+four-channel input using the same split and donors. It includes the paired
+comparison, per-instance logits, run archive, and reproduction commands.
+
 ## Recompute the estimates
 
 From this directory, with Python and NumPy installed:
