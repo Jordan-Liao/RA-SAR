@@ -1,4 +1,4 @@
-# IGARSS manuscript text
+# Manuscript text
 
 ## Abstract
 

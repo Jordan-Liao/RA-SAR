@@ -1,5 +1,5 @@
 {
-  "protocol": "IGARSS_Server_Protocol_ZH.md, copied verbatim into scripts",
+  "protocol": "scripts/Server_Protocol_ZH.md",
   "model": "torchvision ResNet18 weights=None; grayscale 3x3 stride1 pad1, Kaiming-normal stem, identity maxpool, GAP, 40 labels",
   "seeds": [1701,1702,1703], "draw_ids": [0,1,2],
   "optimizer": {"type":"AdamW","lr":0.001,"weight_decay":0.0001,"cosine_min_lr":0.000001,"epochs":60,"batch":128,"last_batch":96},

@@ -8,9 +8,9 @@
     "model_1702.pt": "2df515d193f899b3341b738593b7b0402190a5080c25b327b7fa764d705b9f52",
     "model_1703.pt": "015e01783e999d2bd25b5a90354e1d2051e762efd0b34dad2a85b2c4e50cc951",
     "normalization.json": "9b737067a7b7373c9c7f69d41c12facebf258b97d594d949667f91e2270aa10a",
-    "protocol_locked.json": "64c14df2101c7c0509616825f8a932b48828d4300ae0b56ea5b0121c4a776dc6",
+    "protocol_locked.json": "6b350e9c35c1ea786d9ce72cdb541c030ace36b2f911207e53f20294918a7047",
     "reproduce.sh": "ce8f079ce18d68bd6b0c8ea6841858e6e42d7dc45e93a97ece2a128ff17904ba",
-    "scripts/IGARSS_Server_Protocol_ZH.md": "69f17f1fcb5fdeb14c8adc455e5c62c920d43c926016c65bb3fa67d808d3d13b",
+    "scripts/Server_Protocol_ZH.md": "60f3a828958340386afdf8f1b2b857e0f182f4cb967191c3ad5703cac56df3b9",
     "scripts/air_frontend.py": "82b659a6162e52a1227938ded2f707c7ae840df873e6aad6f72f121d17921794",
     "scripts/air_geometry.py": "e7d89e6b08108e22f9253c72287ebff778764c6ee911a26db89f047aca1e2047",
     "scripts/aircraft.py": "ccef8283d1a992e82844aa892d0cd74d08060a511975c2cc531ef8d184edacc3",
@@ -35,7 +35,7 @@
     1703
   ],
   "protocol": {
-    "protocol": "IGARSS_Server_Protocol_ZH.md, copied verbatim into scripts",
+    "protocol": "scripts/Server_Protocol_ZH.md",
     "model": "torchvision ResNet18 weights=None; grayscale 3x3 stride1 pad1, Kaiming-normal stem, identity maxpool, GAP, 40 labels",
     "seeds": [
       1701,
@@ -98,5 +98,13 @@
     "examples": "12 IDs with lowest SHA256 of IG27-example|relative_tif, draw 0",
     "primary": "main mask I_total Top-1",
     "repository_commit": "5dcf21af61412960af7e6535302022e3d70106f9"
+  },
+  "publication": {
+    "note": "The protocol title and path were edited for publication. All experimental settings and the recorded model, input and code digests were preserved.",
+    "original_server_manifest_sha256": "32d15091ae63992e796417ffd482042ed6beff60d76140915149be4f99b1e2c2",
+    "original_sha256": {
+      "scripts/Server_Protocol_ZH.md": "69f17f1fcb5fdeb14c8adc455e5c62c920d43c926016c65bb3fa67d808d3d13b",
+      "protocol_locked.json": "64c14df2101c7c0509616825f8a932b48828d4300ae0b56ea5b0121c4a776dc6"
+    }
   }
 }

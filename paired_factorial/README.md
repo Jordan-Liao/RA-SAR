@@ -1,4 +1,4 @@
-# IGARSS 2027 paired factorial experiments
+# Paired factorial experiments
 
 The main vehicle experiment evaluates three ResNet‑18 training seeds on 3,264
 ATRNet-STAR chips from 32 held-out acquisition groups. The primary Top-1
@@ -8,7 +8,7 @@ Across the two prespecified protection checks, the estimates are +6.56 and
 the fixed low- and high-backscatter donor bank.
 
 - [Full report in Chinese](report.md) and [English manuscript text](manuscript_update.md)
-- [Protocol](scripts/IGARSS_Server_Protocol_ZH.md), [vehicle audit](audit.json),
+- [Protocol](scripts/Server_Protocol_ZH.md), [vehicle audit](audit.json),
   and [historical aircraft table audit](aircraft_table_iii_audit.json)
 - [Paper tables](figures/paper_tables.pdf), [paired inputs](figures/fig1_paper.pdf),
   [vehicle interactions](figures/fig2_grouped_interactions.pdf), and
@@ -44,5 +44,6 @@ done
 If NumPy or the BLAS implementation differs, the last digits of floating-point
 values can vary. The freeze files and the full server reproduction guide refer
 to the original run directory, which also contains local data caches, example
-arrays, and trained checkpoints. The `SHA256SUMS` list covers this published
+arrays, and trained checkpoints. The vehicle freeze record lists the original
+and published hashes for the renamed protocol documents. The `SHA256SUMS` list covers this published
 directory.
