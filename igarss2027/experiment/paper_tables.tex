@@ -1,0 +1,23 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{graphicx}
+\renewcommand{\thetable}{\Roman{table}}
+\begin{document}
+\begin{table}[ht]
+\centering
+\caption{Vehicles: paired outcomes on 3,264 chips from 32 held-out acquisition groups. Top-1 levels are in percent and contrasts are in percentage points. Margin is the true class logit minus the largest incorrect logit. Brackets contain the 95\% acquisition-group bootstrap intervals.}
+\resizebox{\linewidth}{!}{\input{table_I_vehicles.tex}}
+\end{table}
+\begin{table}[ht]
+\centering
+\caption{Aircraft: new paired analysis on 1,300 instances from 385 source scenes. A and B use low- and high-backscatter donor backgrounds. S150 and S188 are separately trained four-channel ResNet-18 models. Top-1 levels are in percent, Top-1 contrasts are in percentage points, and margins are in logit units. Brackets contain the 95\% receiver-scene bootstrap intervals.}
+\resizebox{\linewidth}{!}{\input{table_II_aircraft.tex}}
+\end{table}
+\renewcommand{\thetable}{S\arabic{table}}
+\setcounter{table}{0}
+\begin{table}[ht]
+\centering
+\caption{Vehicles: sensitivity to core protection and the compositing boundary. The center-hard mask is the prespecified primary policy.}
+\resizebox{\linewidth}{!}{\input{table_vehicle_sensitivity.tex}}
+\end{table}
+\end{document}

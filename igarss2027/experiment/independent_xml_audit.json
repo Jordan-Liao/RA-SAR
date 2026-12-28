@@ -1,0 +1,79 @@
+{
+  "groups_verified": 192,
+  "xmls_verified": 768,
+  "border_examples": [
+    {
+      "id": "SHACMAN_DeLong_X3000/KU_VH_15_330_765670.tif",
+      "box": [
+        -4,
+        4,
+        133,
+        124
+      ]
+    },
+    {
+      "id": "SHACMAN_DeLong_M3000/KU_HH_30_330_337433.tif",
+      "box": [
+        1,
+        4,
+        127,
+        116
+      ]
+    },
+    {
+      "id": "SHACMAN_DeLong_X3000/KU_HV_45_180_411297.tif",
+      "box": [
+        7,
+        -3,
+        122,
+        131
+      ]
+    },
+    {
+      "id": "SHACMAN_DeLong_X3000/KU_VH_60_315_743627.tif",
+      "box": [
+        -6,
+        6,
+        134,
+        122
+      ]
+    },
+    {
+      "id": "SHACMAN_DeLong_X3000/KU_HV_60_345_569707.tif",
+      "box": [
+        -3,
+        -4,
+        132,
+        131
+      ]
+    },
+    {
+      "id": "SHACMAN_DeLong_M3000/X_VH_15_150_585256.tif",
+      "box": [
+        1,
+        12,
+        127,
+        125
+      ]
+    },
+    {
+      "id": "SHACMAN_DeLong_X3000/X_VV_30_60_224118.tif",
+      "box": [
+        8,
+        -4,
+        120,
+        132
+      ]
+    },
+    {
+      "id": "SHACMAN_DeLong_X3000/X_HV_45_90_153152.tif",
+      "box": [
+        1,
+        19,
+        127,
+        124
+      ]
+    }
+  ],
+  "coordinate_policy": "P2 stores XML coordinates clipped to [0,128]. A right/bottom value of 128 is an image boundary. Endpoint convention sensitivity uses both visible clipped half-open and inclusive boxes with clamping at 128; inclusive union protects conservatively."
+}

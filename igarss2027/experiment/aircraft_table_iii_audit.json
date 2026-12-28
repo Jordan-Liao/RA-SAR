@@ -1,0 +1,246 @@
+{
+  "rows": [
+    {
+      "model": "hivit_saratrx__TrainContext_S150",
+      "core_px": 150,
+      "oa_terminal": 29.49,
+      "single_or_three_run_feasible_counts": {
+        "1": [],
+        "3": [
+          1150
+        ]
+      },
+      "archived_condition_stats": {
+        "S150_Native": {
+          "oa_mean": 81.08,
+          "oa_sd": 1.61,
+          "macro_mean": 83.74,
+          "macro_sd": 1.0,
+          "margin_mean": 1.458
+        },
+        "S150_ReasmCos2": {
+          "oa_mean": 80.87,
+          "oa_sd": 1.54,
+          "macro_mean": 83.57,
+          "macro_sd": 0.93,
+          "margin_mean": 1.4524
+        },
+        "S150_CleanApron": {
+          "oa_mean": 38.69,
+          "oa_sd": 0.48,
+          "macro_mean": 16.87,
+          "macro_sd": 0.57,
+          "margin_mean": -0.7079
+        },
+        "S150_TerminalClutter": {
+          "oa_mean": 29.49,
+          "oa_sd": 3.74,
+          "macro_mean": 16.82,
+          "macro_sd": 0.96,
+          "margin_mean": -0.9901
+        }
+      },
+      "archived_paired_stats": {
+        "d_oa_pp": -9.21,
+        "oa_ci95": [
+          -11.39,
+          -6.86
+        ],
+        "d_macro_pp": -0.05,
+        "macro_ci95": [
+          -1.28,
+          1.3
+        ],
+        "d_margin_z": -0.2822,
+        "margin_ci95": [
+          -0.3852,
+          -0.1679
+        ],
+        "n_groups": 385,
+        "n_samples": 1300
+      }
+    },
+    {
+      "model": "hivit_saratrx__TrainTight_S188",
+      "core_px": 188,
+      "oa_terminal": 31.87,
+      "single_or_three_run_feasible_counts": {
+        "1": [],
+        "3": [
+          1243
+        ]
+      },
+      "archived_condition_stats": {
+        "S188_Native": {
+          "oa_mean": 79.98,
+          "oa_sd": 0.46,
+          "macro_mean": 82.82,
+          "macro_sd": 0.54,
+          "margin_mean": 1.3865
+        },
+        "S188_ReasmCos2": {
+          "oa_mean": 80.05,
+          "oa_sd": 0.51,
+          "macro_mean": 82.89,
+          "macro_sd": 0.65,
+          "margin_mean": 1.3899
+        },
+        "S188_CleanApron": {
+          "oa_mean": 43.23,
+          "oa_sd": 0.61,
+          "macro_mean": 25.13,
+          "macro_sd": 1.44,
+          "margin_mean": -0.4038
+        },
+        "S188_TerminalClutter": {
+          "oa_mean": 31.87,
+          "oa_sd": 3.69,
+          "macro_mean": 20.39,
+          "macro_sd": 1.16,
+          "margin_mean": -0.8491
+        }
+      },
+      "archived_paired_stats": {
+        "d_oa_pp": -11.36,
+        "oa_ci95": [
+          -14.12,
+          -8.67
+        ],
+        "d_macro_pp": -4.73,
+        "macro_ci95": [
+          -8.15,
+          -1.95
+        ],
+        "d_margin_z": -0.4453,
+        "margin_ci95": [
+          -0.5533,
+          -0.3336
+        ],
+        "n_groups": 385,
+        "n_samples": 1300
+      }
+    },
+    {
+      "model": "antiagc_rn18_scratch__TrainContext_S150",
+      "core_px": 150,
+      "oa_terminal": 29.18,
+      "single_or_three_run_feasible_counts": {
+        "1": [],
+        "3": [
+          1138
+        ]
+      },
+      "archived_condition_stats": {
+        "S150_Native": {
+          "oa_mean": 72.62,
+          "oa_sd": 0.76,
+          "macro_mean": 74.21,
+          "macro_sd": 0.55,
+          "margin_mean": 0.961
+        },
+        "S150_ReasmCos2": {
+          "oa_mean": 72.74,
+          "oa_sd": 0.69,
+          "macro_mean": 74.36,
+          "macro_sd": 0.52,
+          "margin_mean": 0.9601
+        },
+        "S150_CleanApron": {
+          "oa_mean": 56.36,
+          "oa_sd": 1.07,
+          "macro_mean": 51.51,
+          "macro_sd": 1.35,
+          "margin_mean": 0.0795
+        },
+        "S150_TerminalClutter": {
+          "oa_mean": 29.18,
+          "oa_sd": 2.86,
+          "macro_mean": 24.18,
+          "macro_sd": 1.3,
+          "margin_mean": -0.9506
+        }
+      },
+      "archived_paired_stats": {
+        "d_oa_pp": -27.18,
+        "oa_ci95": [
+          -30.02,
+          -24.26
+        ],
+        "d_macro_pp": -27.32,
+        "macro_ci95": [
+          -32.89,
+          -22.06
+        ],
+        "d_margin_z": -1.03,
+        "margin_ci95": [
+          -1.1352,
+          -0.924
+        ],
+        "n_groups": 385,
+        "n_samples": 1300
+      }
+    },
+    {
+      "model": "antiagc_rn18_scratch__TrainTight_S188",
+      "core_px": 188,
+      "oa_terminal": 40.33,
+      "single_or_three_run_feasible_counts": {
+        "1": [],
+        "3": [
+          1573
+        ]
+      },
+      "archived_condition_stats": {
+        "S188_Native": {
+          "oa_mean": 72.82,
+          "oa_sd": 0.25,
+          "macro_mean": 74.71,
+          "macro_sd": 0.35,
+          "margin_mean": 0.9977
+        },
+        "S188_ReasmCos2": {
+          "oa_mean": 72.82,
+          "oa_sd": 0.44,
+          "macro_mean": 74.71,
+          "macro_sd": 0.46,
+          "margin_mean": 0.9983
+        },
+        "S188_CleanApron": {
+          "oa_mean": 62.44,
+          "oa_sd": 1.2,
+          "macro_mean": 60.63,
+          "macro_sd": 1.91,
+          "margin_mean": 0.4013
+        },
+        "S188_TerminalClutter": {
+          "oa_mean": 40.33,
+          "oa_sd": 4.95,
+          "macro_mean": 31.9,
+          "macro_sd": 1.57,
+          "margin_mean": -0.5885
+        }
+      },
+      "archived_paired_stats": {
+        "d_oa_pp": -22.1,
+        "oa_ci95": [
+          -24.86,
+          -19.37
+        ],
+        "d_macro_pp": -28.72,
+        "macro_ci95": [
+          -34.05,
+          -22.73
+        ],
+        "d_margin_z": -0.9898,
+        "margin_ci95": [
+          -1.0891,
+          -0.8915
+        ],
+        "n_groups": 385,
+        "n_samples": 1300
+      }
+    }
+  ],
+  "verified": "archived OA mean/SD and receiver-scene grouped paired bootstrap function; sample count 1300, groups 385",
+  "missing": "Original predictions, model checkpoints, exact input/seed reduction and donor assignment not recovered. Three-seed averaging numerically possible for 29.49 but is not proven from the available records."
+}

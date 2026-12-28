@@ -1,0 +1,12 @@
+{
+  "id_count": 8,
+  "masks": [
+    "main",
+    "box_union",
+    "smooth"
+  ],
+  "non_integer_preserved": true,
+  "all_full_frame": true,
+  "first_layer_inputs_differ_A_B": true,
+  "protected_preserved": true
+}

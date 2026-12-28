@@ -1,0 +1,18 @@
+{
+  "protocol": "IGARSS_Server_Protocol_ZH.md, copied verbatim into scripts",
+  "model": "torchvision ResNet18 weights=None; grayscale 3x3 stride1 pad1, Kaiming-normal stem, identity maxpool, GAP, 40 labels",
+  "seeds": [1701,1702,1703], "draw_ids": [0,1,2],
+  "optimizer": {"type":"AdamW","lr":0.001,"weight_decay":0.0001,"cosine_min_lr":0.000001,"epochs":60,"batch":128,"last_batch":96},
+  "selection": "last checkpoint only",
+  "training_precision": "float32 with TF32 training kernels; eval and normalization float32, TF32 disabled",
+  "split_absolute_slots": {"train":[5,6,7,8,9],"calibration":[2,3],"test":[0,11],"embargo":[1,4,10]},
+  "data_policy": "Only train A for gradients, BN updates, train mean and std. Calibration only for verification and reporting. Embargo only decoded by audit.",
+  "masks": {"main":"[30:98,30:98]","box_union":"main union original XML box expanded by 4 px, endpoints inclusive before slicing","smooth":"main with external distance_transform_edt distance, cosine ramp from 0 to 1 at 6 px"},
+  "box_sensitivity_analysis": "report inclusive and half-open coverage summaries, inclusive expanded union as predeclared conservative mask",
+  "views_and_prf":"ABCDEF as supplied; SHA256 first 8 bytes big endian of IG27|relative_tif|draw; new W only once per id/draw and shared across masks and architectures",
+  "bootstrap":{"groups":"pass_group across classes and polarizations","draws":10000,"seed":20270111,"method":"provided paired_factorial.py"},
+  "outputs":"all planned contrasts for Top-1 and margins, all seeds, leave-one-group, transitions; protected pixel check, fractional gains, same clean views and 12 examples",
+  "examples":"12 IDs with lowest SHA256 of IG27-example|relative_tif, draw 0",
+  "primary":"main mask I_total Top-1",
+  "repository_commit":"5dcf21af61412960af7e6535302022e3d70106f9"
+}

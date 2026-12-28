@@ -1,0 +1,102 @@
+{
+  "sha256": {
+    "audit.json": "26b4d6b6c3a89d5f359a4d68f489d187be91f187c5a4de62fe8a1cbb1d019300",
+    "calibration_self_check.json": "05cb40a37c91e257794f6cd365e6e5f4e5a6dda3498b1374453ddf3489cfb90b",
+    "environment.json": "676f5bef84143268127ee32c0c247818deafa47af208e4c920d86fb6215cafae",
+    "independent_xml_audit.json": "70bee9da02bf3b2abe2b6a1e43ee3d9aca1712cfc02c7f93ec4d56066e09c4e5",
+    "model_1701.pt": "8eb88e3c4fea8c33f6d6ce0baa5ca2924f58abd8ec3bf8ce13db111f0ca3dda6",
+    "model_1702.pt": "2df515d193f899b3341b738593b7b0402190a5080c25b327b7fa764d705b9f52",
+    "model_1703.pt": "015e01783e999d2bd25b5a90354e1d2051e762efd0b34dad2a85b2c4e50cc951",
+    "normalization.json": "9b737067a7b7373c9c7f69d41c12facebf258b97d594d949667f91e2270aa10a",
+    "protocol_locked.json": "64c14df2101c7c0509616825f8a932b48828d4300ae0b56ea5b0121c4a776dc6",
+    "reproduce.sh": "ce8f079ce18d68bd6b0c8ea6841858e6e42d7dc45e93a97ece2a128ff17904ba",
+    "scripts/IGARSS_Server_Protocol_ZH.md": "69f17f1fcb5fdeb14c8adc455e5c62c920d43c926016c65bb3fa67d808d3d13b",
+    "scripts/air_frontend.py": "82b659a6162e52a1227938ded2f707c7ae840df873e6aad6f72f121d17921794",
+    "scripts/air_geometry.py": "e7d89e6b08108e22f9253c72287ebff778764c6ee911a26db89f047aca1e2047",
+    "scripts/aircraft.py": "ccef8283d1a992e82844aa892d0cd74d08060a511975c2cc531ef8d184edacc3",
+    "scripts/aircraft_prepare.py": "c2c4589e7d0ca045207ab7c579a9cbbf9bedfd637dd4ac13382124f759e1923b",
+    "scripts/audit.py": "d5a1eeb5bf8d133b0027984d05ca5d32175aa86047e87aa67cfea499837b0689",
+    "scripts/check_xml.py": "afc261b62be065189a7e466d9f001013c8d2179bf4d23c9cd0af7fe8ec3dc0b4",
+    "scripts/evaluate.py": "406c1d22fc1417eb3ccf7d6e290a66dd157d70e2977db8f605a7a12e8eab83ce",
+    "scripts/paired_factorial.py": "41e73362025f56b59dca097a48de40e62be745dd62f1d7017df1608b9e17434b",
+    "scripts/summarize.py": "f0bc4cde1c19f6b363ebfbc335720cb6dbb3159d6fdaf4b78a76ff2c94a82418",
+    "scripts/train.py": "0380e883fc50dbc51f20ba30e36daa9733c8810aec367f8655ec54a364938d54",
+    "scripts/verify_outputs.py": "4cc5ca2e8eb4c2799cd7c61272e4fef5c4976088c4f6309c13671db3a53f6189",
+    "scripts/wall.py": "e2183a51f9853765721c2bdb9d3b29b0dd1ee86e884be15982a1766f96c94098",
+    "scripts/wall_setup.py": "a95a9dba9df26faff0107a9e6a7b7b5681d36d8d8cab9c7f944b06e3ed45111e",
+    "split.csv": "70a28955e1c37068e5fe2010f4ee782f0f1021325bad408258fdaf9a36821be7",
+    "test_pixels.npy": "65a0532f569ec48875eb748f0885a6999c40c6cb17bf83f33646d277cae31e86",
+    "test_rows.npy": "9b850ff8bf25efe042b97378dc90662e0934ee00f4848af0f7d8f5c149413289",
+    "wall_source.json": "1dedeec1f9ba5b8252a50962cf31999a0a19c3c3f6ee7f001a4b09bea765e1e2"
+  },
+  "training_seeds": [
+    1701,
+    1702,
+    1703
+  ],
+  "protocol": {
+    "protocol": "IGARSS_Server_Protocol_ZH.md, copied verbatim into scripts",
+    "model": "torchvision ResNet18 weights=None; grayscale 3x3 stride1 pad1, Kaiming-normal stem, identity maxpool, GAP, 40 labels",
+    "seeds": [
+      1701,
+      1702,
+      1703
+    ],
+    "draw_ids": [
+      0,
+      1,
+      2
+    ],
+    "optimizer": {
+      "type": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "cosine_min_lr": 1e-06,
+      "epochs": 60,
+      "batch": 128,
+      "last_batch": 96
+    },
+    "selection": "last checkpoint only",
+    "training_precision": "float32 with TF32 training kernels; eval and normalization float32, TF32 disabled",
+    "split_absolute_slots": {
+      "train": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "calibration": [
+        2,
+        3
+      ],
+      "test": [
+        0,
+        11
+      ],
+      "embargo": [
+        1,
+        4,
+        10
+      ]
+    },
+    "data_policy": "Only train A for gradients, BN updates, train mean and std. Calibration only for verification and reporting. Embargo only decoded by audit.",
+    "masks": {
+      "main": "[30:98,30:98]",
+      "box_union": "main union original XML box expanded by 4 px, endpoints inclusive before slicing",
+      "smooth": "main with external distance_transform_edt distance, cosine ramp from 0 to 1 at 6 px"
+    },
+    "box_sensitivity_analysis": "report inclusive and half-open coverage summaries, inclusive expanded union as predeclared conservative mask",
+    "views_and_prf": "ABCDEF as supplied; SHA256 first 8 bytes big endian of IG27|relative_tif|draw; new W only once per id/draw and shared across masks and architectures",
+    "bootstrap": {
+      "groups": "pass_group across classes and polarizations",
+      "draws": 10000,
+      "seed": 20270111,
+      "method": "provided paired_factorial.py"
+    },
+    "outputs": "all planned contrasts for Top-1 and margins, all seeds, leave-one-group, transitions; protected pixel check, fractional gains, same clean views and 12 examples",
+    "examples": "12 IDs with lowest SHA256 of IG27-example|relative_tif, draw 0",
+    "primary": "main mask I_total Top-1",
+    "repository_commit": "5dcf21af61412960af7e6535302022e3d70106f9"
+  }
+}

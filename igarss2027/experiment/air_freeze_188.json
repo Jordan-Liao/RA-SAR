@@ -1,0 +1,35 @@
+{
+  "files": {
+    "air_model_188_1701.pt": "f43a3631b57f6d436c0050fa0db74cfb9eac180552f529f5c541cfa923c188e7",
+    "air_model_188_1702.pt": "22d5d774fdffee7924bb8e2eb043e190627f5414f8112413f6b1224522137103",
+    "air_model_188_1703.pt": "fa04549f573a201387bc4f7776c301b8514b57457a363715fc3ae73e4d73f0bf",
+    "aircraft_train_188.npy": "1417969f483da8f54e2ed3076d5b4a58a49fb120315810dac54ffd655239dcbc",
+    "aircraft_val_188.npy": "a5aa6a4d88160cac43c89780944cb68095fe2162274d138aac95785b275d293f",
+    "aircraft_test_188.npy": "5c07b5b70e86a2a06c2d0e862d85624bf1427dac7a5208f3cf46b37331cc44be",
+    "aircraft_train_index.npz": "c5f25d3da10813382d9245eb8de63d90a9b36365dae6ac59d44cb74e986cac94",
+    "aircraft_val_index.npz": "47b45fbc526aed50e1f6a7d5e2fc7de84788cdc8850f5b9c61c60ffed71c21ce",
+    "aircraft_test_index.npz": "3f0236df67c7a2828d3a17f3eb12856b53ca795a1f57f2b99f0dd1255f13fe25",
+    "aircraft_protocol_locked.json": "af2c709453aab803d01956c8de15b15de8d27df5e1fe4552cf92d4b7a75ebe63",
+    "aircraft_donors.json": "07dd5293df4b1a45dcf3a9d7925058dc468257115caccb60d3f63d066c1e7d8f",
+    "aircraft_split_audit.json": "e030cda4805bd2adc9014ab04ab5b2466d1072879497a1a50d25a536858ffb37",
+    "aircraft_reused_functions.json": "49a0bcd46b8d16ad4afa3306587164b37a572b07d632e68b91467a990264c492",
+    "environment.json": "676f5bef84143268127ee32c0c247818deafa47af208e4c920d86fb6215cafae",
+    "reproduce.sh": "ce8f079ce18d68bd6b0c8ea6841858e6e42d7dc45e93a97ece2a128ff17904ba",
+    "scripts/aircraft.py": "ccef8283d1a992e82844aa892d0cd74d08060a511975c2cc531ef8d184edacc3",
+    "scripts/aircraft_prepare.py": "c2c4589e7d0ca045207ab7c579a9cbbf9bedfd637dd4ac13382124f759e1923b",
+    "scripts/air_frontend.py": "82b659a6162e52a1227938ded2f707c7ae840df873e6aad6f72f121d17921794",
+    "scripts/air_geometry.py": "e7d89e6b08108e22f9253c72287ebff778764c6ee911a26db89f047aca1e2047",
+    "scripts/paired_factorial.py": "41e73362025f56b59dca097a48de40e62be745dd62f1d7017df1608b9e17434b"
+  },
+  "seed": [
+    1701,
+    1702,
+    1703
+  ],
+  "draws": [
+    0,
+    1,
+    2
+  ],
+  "protocol_b_sha": "04a4b1fc52145bef42fd393542e6cd61ac17f15cf78ffbc36a224b5855de378a"
+}

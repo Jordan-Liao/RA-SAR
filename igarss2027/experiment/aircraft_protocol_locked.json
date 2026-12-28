@@ -1,0 +1,8 @@
+{
+  "scope":"New Protocol-B six-view replication. Original Table III artifacts are separately audited.",
+  "geometry":"224 square canvas, separately train native S150 and S188. Hard paste identical annotated core into each donor canvas; 2-pixel cosine reassembly as extra control.",
+  "donors":"Screen original scenes outside every Protocol B split by full decoded grayscale SHA; use annotation-free candidate crops with 20-pixel box margin, 10 draws per scene, no more than 15% zeros. For each scene require three distinct valid candidate patches. Rank scenes by median (mean + 92nd percentile)/2. Bottom and top 385 scenes serve as low and high backscatter proxies. Each receiver scene receives a unique pair of donor scenes; each of the 3 draws uses one distinct patch from each donor, shared across recipients in that scene and between scales. This is a radiometric proxy, not verified apron/terminal semantics.",
+  "network":"Four float32 channels derived after gray intervention, reusing Stage 7 AntiAGC frontend, x4 resized to 112. Random-init torchvision RN18, 3x3 stride2 stem, no maxpool, 7 classes, source-native fixed last 20 epochs.",
+  "training":"3 seeds 1701-1703 for each scale, AdamW lr=.001 wd=.0001 batch128 cosine to .000001, train A native only; validation metrics diagnostic; no augmentation; train TF32",
+  "evaluation":"3 draws, FP32 TF32 off; one cluster per receiver original scene, no donor scene shared across receiver groups; 10000 bootstrap seed 20270111; by scale only"
+}

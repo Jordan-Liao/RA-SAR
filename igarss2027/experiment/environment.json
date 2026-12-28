@@ -1,0 +1,12 @@
+{
+  "python": "3.11.17",
+  "torch": "2.10.0+cu128",
+  "torchvision": "0.25.0+cu128",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "pillow": "12.3.0",
+  "opencv": "5.1.0",
+  "gpu": "NVIDIA H100 PCIe",
+  "cuda": "12.8",
+  "cudnn": 91002
+}

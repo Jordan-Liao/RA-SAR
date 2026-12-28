@@ -1,0 +1,17 @@
+{
+  "source": "/myfile/projects/RA-SAR-CL-SIPC/CL-SIPC/\u4ee3\u7801/stage2_atr/stage2e_cloudhead_v2_20261127/stage2e_cloudhead_v2.py",
+  "prepared_original": "/myfile/projects/clsipc_frozen_20261226_123351/\u4ee3\u7801/stage2_atr/stage2e_cloudhead_v2_20261127/stage2e_cloudhead_v2.py",
+  "line": 79,
+  "pixel_equal_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ]
+}
